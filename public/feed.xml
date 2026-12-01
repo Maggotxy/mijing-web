@@ -6,7 +6,7 @@
     <description>小觅法务是企业法务 AI 平台，专注合同、用工与企业知识，为没有专职法务的企业提供随时可用的日常法务支持。</description>
     <language>zh-CN</language>
     <copyright>天津觅径科技有限公司 · 津ICP备2026009754号-2</copyright>
-    <lastBuildDate>Mon, 02 Nov 2026 17:17:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:05:00 +0800</lastBuildDate>
     <atom:link href="https://mjvia.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>小觅法务 · 企业法务 AI</title>
@@ -91,6 +91,48 @@
       <guid isPermaLink="true">https://mjvia.com/guide/severance-pay-calculation</guid>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0800</pubDate>
       <description>解除劳动合同，经济补偿按工作年限算：每满一年一个月工资，六个月以上不满一年按一年，不满六个月半个月。</description>
+    </item>
+    <item>
+      <title>劳动争议怎么申请仲裁？</title>
+      <link>https://mjvia.com/guide/labor-arbitration</link>
+      <guid isPermaLink="true">https://mjvia.com/guide/labor-arbitration</guid>
+      <pubDate>Mon, 24 Nov 2026 00:00:00 +0800</pubDate>
+      <description>劳动争议先协商、调解，调解不成再申请仲裁，不能直接起诉。申请仲裁的时效期间为一年，仲裁庭应当自受理之日起四十五日内结束裁决。</description>
+    </item>
+    <item>
+      <title>劳动合同到期不续签，补偿怎么算？</title>
+      <link>https://mjvia.com/guide/contract-expiry-renewal</link>
+      <guid isPermaLink="true">https://mjvia.com/guide/contract-expiry-renewal</guid>
+      <pubDate>Mon, 24 Nov 2026 00:00:00 +0800</pubDate>
+      <description>劳动合同到期不续签，补偿要看是谁不续、条件变没变：用人单位不续订要给经济补偿；维持或提高条件续订、劳动者不同意续订的，不用给。</description>
+    </item>
+    <item>
+      <title>试用期最长是多久？工资最低是多少？</title>
+      <link>https://mjvia.com/guide/probation-period</link>
+      <guid isPermaLink="true">https://mjvia.com/guide/probation-period</guid>
+      <pubDate>Mon, 24 Nov 2026 00:00:00 +0800</pubDate>
+      <description>试用期长短看合同期限：三个月以上不满一年不超过一个月，一年以上不满三年不超过二个月，三年以上固定期限和无固定期限不超过六个月；试用期工资有两条底线。</description>
+    </item>
+    <item>
+      <title>企业法务 Agent｜面向中小企业的法务智能体</title>
+      <link>https://mjvia.com/enterprise-legal-agent</link>
+      <guid isPermaLink="true">https://mjvia.com/enterprise-legal-agent</guid>
+      <pubDate>Mon, 24 Nov 2026 00:00:00 +0800</pubDate>
+      <description>小觅法务企业法务 Agent（法务智能体、法务 AI 助手），面向中小企业日常法务：合同审查、用工预检与企业知识管理。</description>
+    </item>
+    <item>
+      <title>法务AI｜中小企业法务 AI 怎么选</title>
+      <link>https://mjvia.com/legal-ai</link>
+      <guid isPermaLink="true">https://mjvia.com/legal-ai</guid>
+      <pubDate>Mon, 24 Nov 2026 00:00:00 +0800</pubDate>
+      <description>法务AI 是什么、能做什么、怎么选：面向中小企业日常法务的选型标准与场景，覆盖合同审查、用工预检与企业知识管理。</description>
+    </item>
+    <item>
+      <title>小觅月报 2026-12</title>
+      <link>https://mjvia.com/monthly/2026-12</link>
+      <guid isPermaLink="true">https://mjvia.com/monthly/2026-12</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <description>小觅月报 2026 年 12 月：5 篇指南与 2 个主题页上线，指南共 10 篇；拼音域名 301 上线；Bing 解封重推；Perplexity 首次引用 mjvia.com；调研仍为 0 份回答。</description>
     </item>
   </channel>
 </rss>

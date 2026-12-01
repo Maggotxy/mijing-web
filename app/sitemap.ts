@@ -3,6 +3,7 @@ import type { MetadataRoute } from 'next';
 const published = new Date('2026-10-31T00:00:00+08:00');
 const publishedNov2 = new Date('2026-11-02T00:00:00+08:00');
 const publishedNov24 = new Date('2026-11-24T00:00:00+08:00');
+const publishedDec1 = new Date('2026-12-01T00:00:00+08:00');
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
@@ -111,6 +112,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     {
       url: 'https://mjvia.com/monthly/2026-11',
       lastModified: new Date('2026-11-01T00:00:00+08:00'),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: 'https://mjvia.com/monthly/2026-12',
+      lastModified: publishedDec1,
       changeFrequency: 'monthly',
       priority: 0.7,
     },
