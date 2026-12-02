@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://mjvia.com/guide</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -75,6 +75,12 @@
   <url>
     <loc>https://mjvia.com/guide/probation-period</loc>
     <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mjvia.com/guide/liquidated-damages</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

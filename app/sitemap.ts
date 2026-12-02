@@ -4,6 +4,7 @@ const published = new Date('2026-10-31T00:00:00+08:00');
 const publishedNov2 = new Date('2026-11-02T00:00:00+08:00');
 const publishedNov24 = new Date('2026-11-24T00:00:00+08:00');
 const publishedDec1 = new Date('2026-12-01T00:00:00+08:00');
+const publishedDec2 = new Date('2026-12-02T00:00:00+08:00');
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
@@ -21,7 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: 'https://mjvia.com/guide',
-      lastModified: publishedNov24,
+      lastModified: publishedDec2,
       changeFrequency: 'weekly',
       priority: 0.8,
     },
@@ -82,6 +83,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     {
       url: 'https://mjvia.com/guide/probation-period',
       lastModified: publishedNov24,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://mjvia.com/guide/liquidated-damages',
+      lastModified: publishedDec2,
       changeFrequency: 'monthly',
       priority: 0.8,
     },

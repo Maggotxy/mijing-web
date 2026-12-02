@@ -6,7 +6,7 @@
     <description>小觅法务是企业法务 AI 平台，专注合同、用工与企业知识，为没有专职法务的企业提供随时可用的日常法务支持。</description>
     <language>zh-CN</language>
     <copyright>天津觅径科技有限公司 · 津ICP备2026009754号-2</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 11:05:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:00:20 +0800</lastBuildDate>
     <atom:link href="https://mjvia.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>小觅法务 · 企业法务 AI</title>
@@ -133,6 +133,13 @@
       <guid isPermaLink="true">https://mjvia.com/monthly/2026-12</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
       <description>小觅月报 2026 年 12 月：5 篇指南与 2 个主题页上线，指南共 10 篇；拼音域名 301 上线；Bing 解封重推；Perplexity 首次引用 mjvia.com；调研仍为 0 份回答。</description>
+    </item>
+    <item>
+      <title>合同里的违约金怎么写才有效？</title>
+      <link>https://mjvia.com/guide/liquidated-damages</link>
+      <guid isPermaLink="true">https://mjvia.com/guide/liquidated-damages</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
+      <description>违约金要写清触发情形、责任形式和计算方法：可以约定固定数额，也可以约定损失赔偿额的计算方法。数额没有固定法定上限，以实际损失为参照。</description>
     </item>
   </channel>
 </rss>

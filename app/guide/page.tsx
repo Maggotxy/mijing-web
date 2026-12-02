@@ -2,11 +2,11 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: '指南 | 小觅法务',
-  description: '中小企业日常法务指南：没有法务怎么审合同、合同审查重点看哪些条款、入职文件检查清单、解除与离职风险预检、对方拖欠货款怎么办、合同里的定金最多是多少、解除劳动合同经济补偿怎么算、劳动争议怎么申请仲裁、劳动合同到期不续签补偿怎么算、试用期最长多久工资最低多少。答案前置、引用法条原文，给可验证的做法。',
+  description: '中小企业日常法务指南：没有法务怎么审合同、合同审查重点看哪些条款、入职文件检查清单、解除与离职风险预检、对方拖欠货款怎么办、合同里的定金最多是多少、解除劳动合同经济补偿怎么算、劳动争议怎么申请仲裁、劳动合同到期不续签补偿怎么算、试用期最长多久工资最低多少、合同里的违约金怎么写才有效。答案前置、引用法条原文，给可验证的做法。',
   alternates: { canonical: '/guide' },
   openGraph: {
     title: '指南 | 小觅法务',
-    description: '中小企业日常法务指南：没有法务怎么审合同、合同审查重点看哪些条款、入职文件检查清单、解除与离职风险预检、对方拖欠货款怎么办、合同里的定金最多是多少、解除劳动合同经济补偿怎么算、劳动争议怎么申请仲裁、劳动合同到期不续签补偿怎么算、试用期最长多久工资最低多少。答案前置、引用法条原文，给可验证的做法。',
+    description: '中小企业日常法务指南：没有法务怎么审合同、合同审查重点看哪些条款、入职文件检查清单、解除与离职风险预检、对方拖欠货款怎么办、合同里的定金最多是多少、解除劳动合同经济补偿怎么算、劳动争议怎么申请仲裁、劳动合同到期不续签补偿怎么算、试用期最长多久工资最低多少、合同里的违约金怎么写才有效。答案前置、引用法条原文，给可验证的做法。',
     type: 'website',
     url: '/guide',
     images: [{ url: '/images/og-image.png', width: 1200, height: 630, alt: '小觅法务 · 企业法务 AI' }],
@@ -20,7 +20,7 @@ const structuredData = {
     {
       '@type': 'CollectionPage',
       name: '指南',
-      description: '中小企业日常法务指南：没有法务怎么审合同、合同审查重点看哪些条款、入职文件检查清单、解除与离职风险预检、对方拖欠货款怎么办、合同里的定金最多是多少、解除劳动合同经济补偿怎么算、劳动争议怎么申请仲裁、劳动合同到期不续签补偿怎么算、试用期最长多久工资最低多少。',
+      description: '中小企业日常法务指南：没有法务怎么审合同、合同审查重点看哪些条款、入职文件检查清单、解除与离职风险预检、对方拖欠货款怎么办、合同里的定金最多是多少、解除劳动合同经济补偿怎么算、劳动争议怎么申请仲裁、劳动合同到期不续签补偿怎么算、试用期最长多久工资最低多少、合同里的违约金怎么写才有效。',
       url: 'https://mjvia.com/guide',
       isPartOf: { '@type': 'WebSite', name: '小觅法务', url: 'https://mjvia.com/' },
       hasPart: [
@@ -34,6 +34,7 @@ const structuredData = {
         { '@type': 'Article', headline: '劳动争议怎么申请仲裁？', url: 'https://mjvia.com/guide/labor-arbitration' },
         { '@type': 'Article', headline: '劳动合同到期不续签，补偿怎么算？', url: 'https://mjvia.com/guide/contract-expiry-renewal' },
         { '@type': 'Article', headline: '试用期最长是多久？工资最低是多少？', url: 'https://mjvia.com/guide/probation-period' },
+        { '@type': 'Article', headline: '合同里的违约金怎么写才有效？', url: 'https://mjvia.com/guide/liquidated-damages' },
       ],
     },
     {
@@ -112,6 +113,12 @@ export default function GuideIndex() {
           <a href="/guide/probation-period">
             <h2>试用期最长是多久？工资最低是多少？</h2>
             <p>试用期长短看合同期限，工资有两条底线：不低于相同岗位最低档工资或约定工资的百分之八十，并不低于当地最低工资标准。</p>
+          </a>
+        </li>
+        <li>
+          <a href="/guide/liquidated-damages">
+            <h2>合同里的违约金怎么写才有效？</h2>
+            <p>违约金要写清触发情形、责任形式和计算方法：可以约定固定数额，也可以约定损失赔偿额的计算方法。数额没有固定法定上限，以实际损失为参照。</p>
           </a>
         </li>
       </ul>

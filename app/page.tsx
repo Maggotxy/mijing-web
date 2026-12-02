@@ -755,6 +755,12 @@ export default function Home() {
                 <p>试用期长短看合同期限，工资有两条底线：不低于相同岗位最低档工资或约定工资的百分之八十，并不低于当地最低工资标准。</p>
               </a>
             </li>
+            <li>
+              <a href="/guide/liquidated-damages">
+                <h2>合同里的违约金怎么写才有效？</h2>
+                <p>违约金要写清触发情形、责任形式和计算方法：可以约定固定数额，也可以约定损失赔偿额的计算方法。数额没有固定法定上限，以实际损失为参照。</p>
+              </a>
+            </li>
           </ul>
           <nav className="guide-nav" aria-label="主题页">
             <a href="/enterprise-legal-agent">企业法务 Agent｜面向中小企业的法务智能体</a>
