@@ -19,6 +19,8 @@ export const metadata: Metadata = {
   authors: [{ name: '天津觅经科技有限公司' }],
   keywords: ['企业法务 AI', '合同审查', '条款修改', '小觅法务'],
   other: { dateUpdate: buildDate },
+  // 百度搜索资源平台站点验证（裸域 mjvia.com），删除会导致验证失效
+  verification: { other: { 'baidu-site-verification': 'codeva-BkoEdtZPLG' } },
 };
 export const viewport: Viewport = { themeColor: '#ffffff' };
 const structuredData = {
