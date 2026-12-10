@@ -39,19 +39,32 @@ jobs:
             grep -q '"@type":"FAQPage"' /tmp/page.html
           done
 
-      - name: Both domains serve valid, self-referencing sitemaps
+      - name: mjvia.com sitemap is valid and self-referencing
         run: |
-          for host in mjvia.com xiaomifawu.com; do
-            curl -fsSL --max-time 20 "https://$host/sitemap.xml" -o /tmp/sitemap.xml
-            python3 -c "import xml.dom.minidom; xml.dom.minidom.parse('/tmp/sitemap.xml')"
-            n=$(grep -c '<loc>' /tmp/sitemap.xml)
-            test "$n" -ge 18
-            grep -q "<loc>https://$host</loc>" /tmp/sitemap.xml
-            other=$([ "$host" = "mjvia.com" ] && echo "xiaomifawu.com" || echo "mjvia.com")
-            ! grep -q "<loc>https://$other" /tmp/sitemap.xml
-            for p in guide/sme-contract-review legal-ai enterprise-legal-agent; do
-              grep -q "https://$host/$p" /tmp/sitemap.xml
-            done
+          curl -fsSL --max-time 20 https://mjvia.com/sitemap.xml -o /tmp/sitemap.xml
+          python3 -c "import xml.dom.minidom; xml.dom.minidom.parse('/tmp/sitemap.xml')"
+          n=$(grep -c '<loc>' /tmp/sitemap.xml)
+          test "$n" -ge 18
+          grep -q '<loc>https://mjvia.com</loc>' /tmp/sitemap.xml
+          ! grep -q '<loc>https://xiaomifawu.com' /tmp/sitemap.xml
+          for p in guide/sme-contract-review legal-ai enterprise-legal-agent; do
+            grep -q "https://mjvia.com/$p" /tmp/sitemap.xml
+          done
+
+      # xiaomifawu.com（拼音域）整站 301 到 mjvia.com，由 Caddy 侧配置，
+      # 不提供独立 sitemap——否则同一份内容会以两个域名的 URL 出现。
+      # 这里断言跳转仍然生效，防止有人误把它改回独立站点。
+      - name: xiaomifawu.com consolidates into mjvia.com via 301
+        run: |
+          for p in "" sitemap.xml robots.txt; do
+            url="https://xiaomifawu.com/$p"
+            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 "$url")
+            loc=$(curl -s -o /dev/null -w '%{redirect_url}' --max-time 20 "$url")
+            test "$code" = "301" || { echo "$url -> $code"; exit 1; }
+            case "$loc" in
+              https://mjvia.com*) ;;
+              *) echo "$url -> $loc"; exit 1 ;;
+            esac
           done
 
       - name: GEO surfaces return 200
