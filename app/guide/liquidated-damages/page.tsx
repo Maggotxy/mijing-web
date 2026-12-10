@@ -1,4 +1,6 @@
+import SiteFooter from '@/components/site-footer';
 import type { Metadata } from 'next';
+import GuideHeader from '@/components/guide-header';
 
 export const metadata: Metadata = {
   title: '合同里的违约金怎么写才有效？ | 小觅法务',
@@ -58,7 +60,9 @@ const structuredData = {
 
 export default function GuideLiquidatedDamages() {
   return (
-    <article className="guide">
+    <>
+      <article className="guide" id="top">
+      <GuideHeader />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\\u003c') }} />
       <p className="eyebrow">小觅法务 · 指南</p>
       <h1>合同里的违约金怎么写才有效？</h1>
@@ -119,6 +123,7 @@ export default function GuideLiquidatedDamages() {
 
       <nav className="guide-nav" aria-label="相关链接">
         <a href="/guide/deposit-max-amount">相关指南：合同里的定金最多是多少？</a>
+        <a href="/product/contract-review">产品：合同审查</a>
         <a href="/guide">全部指南</a>
         <a href="/">返回首页</a>
       </nav>
@@ -127,5 +132,7 @@ export default function GuideLiquidatedDamages() {
         <a className="pill light" href="https://app.mjvia.com">进入工作台<span>→</span></a>
       </div>
     </article>
+      <SiteFooter />
+    </>
   );
 }

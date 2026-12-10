@@ -1,4 +1,6 @@
+import SiteFooter from '@/components/site-footer';
 import type { Metadata } from 'next';
+import GuideHeader from '@/components/guide-header';
 
 export const metadata: Metadata = {
   title: '解除与离职风险预检 | 小觅法务',
@@ -58,7 +60,9 @@ const structuredData = {
 
 export default function GuideTerminationRiskCheck() {
   return (
-    <article className="guide">
+    <>
+      <article className="guide" id="top">
+      <GuideHeader />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\\u003c') }} />
       <p className="eyebrow">小觅法务 · 指南</p>
       <h1>解除与离职风险预检</h1>
@@ -105,6 +109,7 @@ export default function GuideTerminationRiskCheck() {
 
       <nav className="guide-nav" aria-label="相关链接">
         <a href="/guide/overdue-payment-recovery">下一篇：对方拖欠货款怎么办</a>
+        <a href="/product/hr-precheck">产品：用工预检</a>
         <a href="/guide">全部指南</a>
         <a href="/">返回首页</a>
       </nav>
@@ -113,5 +118,7 @@ export default function GuideTerminationRiskCheck() {
         <a className="pill light" href="https://app.mjvia.com">进入工作台<span>→</span></a>
       </div>
     </article>
+      <SiteFooter />
+    </>
   );
 }

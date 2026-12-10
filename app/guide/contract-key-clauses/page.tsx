@@ -1,4 +1,6 @@
+import SiteFooter from '@/components/site-footer';
 import type { Metadata } from 'next';
+import GuideHeader from '@/components/guide-header';
 
 export const metadata: Metadata = {
   title: '合同审查重点看哪些条款 | 小觅法务',
@@ -58,7 +60,9 @@ const structuredData = {
 
 export default function GuideContractKeyClauses() {
   return (
-    <article className="guide">
+    <>
+      <article className="guide" id="top">
+      <GuideHeader />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\u003c') }} />
       <p className="eyebrow">小觅法务 · 指南</p>
       <h1>合同审查重点看哪些条款</h1>
@@ -122,6 +126,7 @@ export default function GuideContractKeyClauses() {
       <nav className="guide-nav" aria-label="相关链接">
         <a href="/guide/onboarding-document-checklist">下一篇：入职文件检查清单</a>
         <a href="/guide/sme-contract-review">相关指南：中小企业没有法务，怎么审合同</a>
+        <a href="/product/contract-review">产品：合同审查</a>
         <a href="/guide">全部指南</a>
         <a href="/">返回首页</a>
       </nav>
@@ -130,5 +135,7 @@ export default function GuideContractKeyClauses() {
         <a className="pill light" href="https://app.mjvia.com">进入工作台<span>→</span></a>
       </div>
     </article>
+      <SiteFooter />
+    </>
   );
 }

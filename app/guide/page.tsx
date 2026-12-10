@@ -1,17 +1,19 @@
+import SiteFooter from '@/components/site-footer';
 import type { Metadata } from 'next';
+import GuideHeader from '@/components/guide-header';
 
 export const metadata: Metadata = {
-  title: '指南 | 小觅法务',
-  description: '中小企业日常法务指南：没有法务怎么审合同、合同审查重点看哪些条款、入职文件检查清单、解除与离职风险预检、对方拖欠货款怎么办、合同里的定金最多是多少、解除劳动合同经济补偿怎么算、劳动争议怎么申请仲裁、劳动合同到期不续签补偿怎么算、试用期最长多久工资最低多少、合同里的违约金怎么写才有效。答案前置、引用法条原文，给可验证的做法。',
+  title: '企业法务指南｜合同审查、用工与回款 | 小觅法务',
+  description: '中小企业日常法务指南 11 篇：合同审查重点条款、入职与解除风险预检、拖欠货款催收、定金与违约金上限、试用期与补偿计算。答案前置、引用法条原文，给可验证的做法。',
   alternates: { canonical: '/guide' },
   openGraph: {
-    title: '指南 | 小觅法务',
-    description: '中小企业日常法务指南：没有法务怎么审合同、合同审查重点看哪些条款、入职文件检查清单、解除与离职风险预检、对方拖欠货款怎么办、合同里的定金最多是多少、解除劳动合同经济补偿怎么算、劳动争议怎么申请仲裁、劳动合同到期不续签补偿怎么算、试用期最长多久工资最低多少、合同里的违约金怎么写才有效。答案前置、引用法条原文，给可验证的做法。',
+    title: '企业法务指南｜合同审查、用工与回款 | 小觅法务',
+    description: '中小企业日常法务指南 11 篇：合同审查重点条款、入职与解除风险预检、拖欠货款催收、定金与违约金上限、试用期与补偿计算。答案前置、引用法条原文，给可验证的做法。',
     type: 'website',
     url: '/guide',
     images: [{ url: '/images/og-image.png', width: 1200, height: 630, alt: '小觅法务 · 企业法务 AI' }],
   },
-  twitter: { card: 'summary_large_image', title: '指南 | 小觅法务', description: '中小企业日常法务指南：没有法务怎么审合同、合同审查重点看哪些条款。', images: ['/images/og-image.png'] },
+  twitter: { card: 'summary_large_image', title: '企业法务指南｜合同审查、用工与回款 | 小觅法务', description: '中小企业日常法务指南：没有法务怎么审合同、合同审查重点看哪些条款。', images: ['/images/og-image.png'] },
 };
 
 const structuredData = {
@@ -49,7 +51,9 @@ const structuredData = {
 
 export default function GuideIndex() {
   return (
-    <article className="guide">
+    <>
+      <article className="guide" id="top">
+      <GuideHeader />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\u003c') }} />
       <p className="eyebrow">小觅法务 · 指南</p>
       <h1>指南</h1>
@@ -123,6 +127,8 @@ export default function GuideIndex() {
         </li>
       </ul>
       <nav className="guide-nav" aria-label="相关链接">
+        <a href="/product">产品介绍</a>
+        <a href="/pricing">价格</a>
         <a href="/">返回首页</a>
         <a href="/about">关于小觅法务</a>
       </nav>
@@ -131,5 +137,7 @@ export default function GuideIndex() {
         <a className="pill light" href="https://app.mjvia.com">进入工作台<span>→</span></a>
       </div>
     </article>
+      <SiteFooter />
+    </>
   );
 }

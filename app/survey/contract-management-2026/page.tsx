@@ -1,3 +1,4 @@
+import SiteFooter from '@/components/site-footer';
 import type { Metadata } from 'next';
 import SurveyForm from './survey-form';
 
@@ -41,7 +42,8 @@ const structuredData = {
 
 export default function SurveyContractManagement2026() {
   return (
-    <article className="guide survey-page">
+    <>
+      <article className="guide survey-page" id="top">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\u003c') }} />
       <p className="eyebrow">小觅法务 · 调研</p>
       <h1>中小企业合同管理现状调研 2026</h1>
@@ -69,6 +71,8 @@ export default function SurveyContractManagement2026() {
         <p>进入工作台，从一份合同开始，了解与你业务相关的使用方式。</p>
         <a className="pill light" href="https://app.mjvia.com">进入工作台<span>→</span></a>
       </div>
-    </article>
+      </article>
+      <SiteFooter />
+    </>
   );
 }

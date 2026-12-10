@@ -5,20 +5,53 @@ const publishedNov2 = new Date('2026-11-02T00:00:00+08:00');
 const publishedNov24 = new Date('2026-11-24T00:00:00+08:00');
 const publishedDec1 = new Date('2026-12-01T00:00:00+08:00');
 const publishedDec2 = new Date('2026-12-02T00:00:00+08:00');
+const publishedDec5 = new Date('2026-12-05T00:00:00+08:00');
+const publishedDec6 = new Date('2026-12-06T00:00:00+08:00');
+const publishedDec10 = new Date('2026-12-10T00:00:00+08:00');
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: 'https://mjvia.com',
-      lastModified: publishedNov24,
+      lastModified: publishedDec10,
       changeFrequency: 'weekly',
       priority: 1,
     },
     {
       url: 'https://mjvia.com/about',
-      lastModified: publishedNov24,
+      lastModified: publishedDec10,
       changeFrequency: 'monthly',
       priority: 0.7,
+    },
+    {
+      url: 'https://mjvia.com/product',
+      lastModified: publishedDec10,
+      changeFrequency: 'weekly',
+      priority: 0.9,
+    },
+    {
+      url: 'https://mjvia.com/pricing',
+      lastModified: publishedDec6,
+      changeFrequency: 'monthly',
+      priority: 0.9,
+    },
+    {
+      url: 'https://mjvia.com/product/contract-review',
+      lastModified: publishedDec10,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://mjvia.com/product/hr-precheck',
+      lastModified: publishedDec10,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://mjvia.com/product/knowledge',
+      lastModified: publishedDec10,
+      changeFrequency: 'monthly',
+      priority: 0.8,
     },
     {
       url: 'https://mjvia.com/guide',
@@ -94,13 +127,31 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: 'https://mjvia.com/enterprise-legal-agent',
-      lastModified: publishedNov24,
+      lastModified: publishedDec6,
       changeFrequency: 'weekly',
       priority: 0.8,
     },
     {
+      url: 'https://mjvia.com/contact',
+      lastModified: publishedDec6,
+      changeFrequency: 'yearly',
+      priority: 0.6,
+    },
+    {
+      url: 'https://mjvia.com/privacy',
+      lastModified: publishedDec10,
+      changeFrequency: 'yearly',
+      priority: 0.4,
+    },
+    {
+      url: 'https://mjvia.com/terms',
+      lastModified: publishedDec10,
+      changeFrequency: 'yearly',
+      priority: 0.4,
+    },
+    {
       url: 'https://mjvia.com/legal-ai',
-      lastModified: publishedNov24,
+      lastModified: publishedDec6,
       changeFrequency: 'weekly',
       priority: 0.8,
     },
@@ -124,7 +175,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: 'https://mjvia.com/monthly/2026-12',
-      lastModified: publishedDec1,
+      lastModified: publishedDec6,
       changeFrequency: 'monthly',
       priority: 0.7,
     },

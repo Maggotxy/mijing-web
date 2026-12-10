@@ -1,4 +1,6 @@
+import SiteFooter from '@/components/site-footer';
 import type { Metadata } from 'next';
+import GuideHeader from '@/components/guide-header';
 
 export const metadata: Metadata = {
   title: '合同里的定金最多是多少？ | 小觅法务',
@@ -58,7 +60,9 @@ const structuredData = {
 
 export default function GuideDepositMaxAmount() {
   return (
-    <article className="guide">
+    <>
+      <article className="guide" id="top">
+      <GuideHeader />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\\u003c') }} />
       <p className="eyebrow">小觅法务 · 指南</p>
       <h1>合同里的定金最多是多少？</h1>
@@ -105,6 +109,7 @@ export default function GuideDepositMaxAmount() {
 
       <nav className="guide-nav" aria-label="相关链接">
         <a href="/guide/contract-key-clauses">相关指南：合同审查重点看哪些条款</a>
+        <a href="/product/contract-review">产品：合同审查</a>
         <a href="/guide">全部指南</a>
         <a href="/">返回首页</a>
       </nav>
@@ -113,5 +118,7 @@ export default function GuideDepositMaxAmount() {
         <a className="pill light" href="https://app.mjvia.com">进入工作台<span>→</span></a>
       </div>
     </article>
+      <SiteFooter />
+    </>
   );
 }

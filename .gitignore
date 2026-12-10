@@ -41,3 +41,7 @@ next-env.d.ts
 serve.log
 *.tsbuildinfo
 .codex-evidence/
+
+# 本地编辑备份快照（不入库，历史交给 git）
+*.bak
+*.bak-*

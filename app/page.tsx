@@ -1,3 +1,4 @@
+import SiteFooter from '@/components/site-footer';
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
@@ -125,7 +126,7 @@ function PlaneMotif({ index }: { index: number }) {
       width="100%"
       height="100%"
       fill="none"
-      stroke="#78956c"
+      stroke="currentColor"
       strokeWidth="1.15"
       strokeLinecap="round"
       strokeLinejoin="round"
@@ -140,7 +141,7 @@ function PlaneMotif({ index }: { index: number }) {
           cx={node.x}
           cy={node.y}
           r={node.r}
-          fill="#edf1e7"
+          fill="#faf9f6"
           strokeOpacity="0.78"
         />
       ))}
@@ -180,6 +181,16 @@ export default function Home() {
   const reduced = useRef(false);
   const userPaused = useRef(false);
   const heroVisible = useRef(false);
+
+  // 按屏宽选视频源：手机 720p（1.6MB）、桌面 1080p（2.9MB）。
+  // 不用 <source media>：该属性在部分浏览器被忽略，会退化成永远加载第一个源。
+  useEffect(() => {
+    const element = video.current;
+    if (!element || element.getAttribute('src')) return;
+    const small = window.matchMedia('(max-width: 760px)').matches;
+    element.setAttribute('src', small ? '/images/hero-v5-720.mp4' : '/images/hero-v5-1080.mp4');
+    element.load();
+  }, []);
 
   useEffect(() => {
     const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -349,6 +360,7 @@ export default function Home() {
   }
   const nav = (
     <>
+      <a href="/product">产品</a>
       <a href="#vision" onClick={() => setMenu(false)}>
         关于小觅法务
       </a>
@@ -420,26 +432,13 @@ export default function Home() {
               onPlay={() => setPaused(false)}
               onPause={() => setPaused(true)}
             >
-              <source src="/images/hero-v4-4k.mp4" type="video/mp4" media="(min-width: 2560px), (min-resolution: 2dppx) and (min-width: 1280px)" />
-              <source src="/images/hero-v4.mp4" type="video/mp4" />
             </video>
           </div>
           <div className="hero-shade" />
-          <div className="hero-topline">
-            <span className="small-dot" /> 为企业前行，觅一条明径
-          </div>
           <div className="hero-content">
-            <p className="eyebrow">小觅法务 / LEGAL INTELLIGENCE</p>
-            <h1>
-              纷繁之中，
-              <br />
-              自有明径。
-            </h1>
+            <h1><span className="hero-brand-line">小觅法务</span><span>纷繁之中，</span><span>自有明径。</span></h1>
             <div className="hero-bottom">
-              <p>
-                你的企业法务 AI。
-                <br className="mobile-break" /> 让经营的每一步，更有把握。
-              </p>
+              <p>小觅法务，天津觅经科技有限公司自研的企业法律智能体。</p>
               <a href="#approach" className="pill light">
                 探索小觅法务{' '}
                 <span>
@@ -461,9 +460,6 @@ export default function Home() {
               {paused ? <Play size={14} /> : <Pause size={14} />}
               <span>{paused ? '播放影像' : '暂停影像'}</span>
             </button>
-          </div>
-          <div className="hero-index" aria-hidden="true">
-            01 — 04
           </div>
         </section>
         <section className="vision section-pad" id="vision">
@@ -610,6 +606,9 @@ export default function Home() {
                 <span className="row-meta">
                   合同起草 · 审查修改 · 履约提醒 · 回款辅助
                 </span>
+                <a className="row-link" href="/product/contract-review">
+                  了解合同审查 →
+                </a>
               </article>
               <article className="expertise-row reveal">
                 <span className="row-number">02 / 用工</span>
@@ -624,6 +623,9 @@ export default function Home() {
                 <span className="row-meta">
                   入职文件检查 · 离职与解除风险预检
                 </span>
+                <a className="row-link" href="/product/hr-precheck">
+                  了解用工预检 →
+                </a>
               </article>
               <article className="expertise-row reveal">
                 <span className="row-number">03 / 企业知识</span>
@@ -636,6 +638,9 @@ export default function Home() {
                   留存企业资料与经你确认的规则，让每一次工作，都建立在已有的理解之上。
                 </p>
                 <span className="row-meta">公司资料 · 企业规则 · 历史记录</span>
+                <a className="row-link" href="/product/knowledge">
+                  了解企业知识 →
+                </a>
               </article>
             </div>
           </div>
@@ -656,7 +661,7 @@ export default function Home() {
               <p>你公司的日常法务，小觅法务能帮到哪一步？</p>
               <p>进入工作台，从一份合同开始，了解与你业务相关的使用方式。</p>
             </div>
-            <a className="pill light" href="https://app.mjvia.com">
+            <a className="pill" href="https://app.mjvia.com">
               进入工作台{' '}
               <span>
                 <ArrowUpRight size={18} />
@@ -769,40 +774,7 @@ export default function Home() {
           </nav>
         </section>
       </main>
-      <footer className="footer section-pad">
-        <div className="footer-top">
-          <a href="#top" className="brand">
-            <Mark />
-            <span>
-              小觅法务
-            </span>
-          </a>
-          <nav aria-label="页脚导航">
-            {nav}
-            <a href="https://app.mjvia.com">进入工作台</a>
-          </nav>
-          <a href="#top" className="back-top">
-            回到顶部 <ArrowUpRight size={17} />
-          </a>
-        </div>
-        <div className="footer-bottom">
-          <span>© {new Date().getFullYear()} 小觅法务</span>
-          <p>小觅法务提供日常法务辅助。重大、复杂法律事务，请咨询专业律师。</p>
-          <span>企业法务 AI</span>
-        </div>
-        <div className="footer-legal">
-          <nav aria-label="网站与法律资料">
-            <a href="https://mjvia.com/about">关于小觅法务</a>
-            <a href="/guide/sme-contract-review">中小企业合同审查指南</a>
-            <a href="/guide/contract-key-clauses">合同审查重点条款</a>
-            <a href="/monthly/2026-11">小觅月报</a>
-            <a href="/survey/contract-management-2026">合同管理调研</a>
-            <a href="https://flk.npc.gov.cn/" target="_blank" rel="noopener noreferrer">国家法律法规数据库</a>
-            <a href="https://www.court.gov.cn/" target="_blank" rel="noopener noreferrer">最高人民法院</a>
-          </nav>
-          <p><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">津ICP备2026009754号-2</a><span>天津觅径科技有限公司</span></p>
-        </div>
-      </footer>
+      <SiteFooter nav={nav} />
     </>
   );
 }
