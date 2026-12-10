@@ -1,4 +1,6 @@
+import SiteFooter from '@/components/site-footer';
 import type { Metadata } from 'next';
+import GuideHeader from '@/components/guide-header';
 
 export const metadata: Metadata = {
   title: '小觅月报 2026-11 | 小觅法务',
@@ -40,7 +42,9 @@ const structuredData = {
 
 export default function Monthly202611() {
   return (
-    <article className="guide">
+    <>
+      <article className="guide" id="top">
+      <GuideHeader />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\u003c') }} />
       <p className="eyebrow">小觅法务 · 小觅月报</p>
       <h1>小觅月报 2026-11</h1>
@@ -48,7 +52,7 @@ export default function Monthly202611() {
       <p className="guide-meta">2026 年 11 月 · 小觅法务</p>
 
       <h2>Slogan 保留「明径」</h2>
-      <p>11 月 1 日，slogan 定为保留「明径」：「纷繁之中，自有明径」等 7 处不动，零改动，无需部署。公司主体仍为天津觅径科技有限公司，品牌英文名 MIJING，官网域名 mjvia.com 不变。</p>
+      <p>11 月 1 日，slogan 定为保留「明径」：「纷繁之中，自有明径」等 7 处不动，零改动，无需部署。公司主体仍为天津觅经科技有限公司，品牌英文名 MIJING，官网域名 mjvia.com 不变。</p>
 
       <h2>百度备案号申诉已提交</h2>
       <p>10 月 31 日 23:58，百度备案号申诉提交成功，状态“未处理”。待百度补全备案信息后，再回站点属性填备案号；百度 sitemap 提交仍待配额恢复。国内搜索以百度为主推进，360 与搜狗不再单做。</p>
@@ -76,5 +80,7 @@ export default function Monthly202611() {
         <a className="pill light" href="https://app.mjvia.com">进入工作台<span>→</span></a>
       </div>
     </article>
+      <SiteFooter />
+    </>
   );
 }

@@ -1,4 +1,6 @@
+import SiteFooter from '@/components/site-footer';
 import type { Metadata } from 'next';
+import GuideHeader from '@/components/guide-header';
 
 export const metadata: Metadata = {
   title: '小觅月报 2026-12 | 小觅法务',
@@ -40,7 +42,9 @@ const structuredData = {
 
 export default function Monthly202612() {
   return (
-    <article className="guide">
+    <>
+      <article className="guide" id="top">
+      <GuideHeader />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\u003c') }} />
       <p className="eyebrow">小觅法务 · 小觅月报</p>
       <h1>小觅月报 2026-12</h1>
@@ -65,8 +69,8 @@ export default function Monthly202612() {
       <h2>月度检查：Perplexity 首次引用 mjvia.com</h2>
       <p>12 月 1 日第二次正式月查（单次抽样）：Perplexity 在回答“小觅法务能帮中小企业做什么？”时首次引用 mjvia.com，一次引用 7 页：首页、《合同里的定金最多是多少？》《企业法务 Agent》《合同审查重点看哪些条款》《法务AI》《中小企业合同管理现状调研 2026》《中小企业没有法务，怎么审合同》；定性正确（法务公司、非律所），价格 4,999 元/年引用准确。ChatGPT 22 条回答中 0 提及、0 引用；豆包、DeepSeek、Kimi、Qwen 四家本月因登录问题未能系统抽查，通义本月 0 条回答。以上均为单次抽样，待下月复测确认。</p>
 
-      <h2>价格不变：4,999 元/年</h2>
-      <p>企业法务年费仍为人民币 4,999 元/年，无变动。11 月 2 日，首页价格 FAQ 增加第 7 条“小觅法务怎么收费？”（按年收费，人民币 4,999 元/年）。</p>
+      <h2>价格调整：4,999 → 4,980 元/年</h2>
+      <p>12 月 6 日，企业法务年费由人民币 4,999 元/年调整为 4,980 元/年，合同审查、用工预检、企业知识三项能力与服务范围不变。同日起官网联系方式增加第二个电话 186 2213 4666 与官方微信 xmfw0707。11 月 2 日，首页价格 FAQ 增加第 7 条“小觅法务怎么收费？”。</p>
 
       <h2>其他更新</h2>
       <p>11 月 2 日，页眉与 favicon 换用官方 logo 的门标几何，OG 图更新。11 月 11 日，页脚增加月报与调研入口，全站启用 HSTS。11 月 24 日，GitHub 官网仓库新增 README 并链回 mjvia.com。</p>
@@ -88,5 +92,7 @@ export default function Monthly202612() {
         <a className="pill light" href="https://app.mjvia.com">进入工作台<span>→</span></a>
       </div>
     </article>
+      <SiteFooter />
+    </>
   );
 }

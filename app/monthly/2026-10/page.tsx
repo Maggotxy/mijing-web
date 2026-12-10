@@ -1,4 +1,6 @@
+import SiteFooter from '@/components/site-footer';
 import type { Metadata } from 'next';
+import GuideHeader from '@/components/guide-header';
 
 export const metadata: Metadata = {
   title: '小觅月报 2026-10 | 小觅法务',
@@ -40,7 +42,9 @@ const structuredData = {
 
 export default function Monthly202610() {
   return (
-    <article className="guide">
+    <>
+      <article className="guide" id="top">
+      <GuideHeader />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\u003c') }} />
       <p className="eyebrow">小觅法务 · 小觅月报</p>
       <h1>小觅月报 2026-10</h1>
@@ -48,7 +52,7 @@ export default function Monthly202610() {
       <p className="guide-meta">2026 年 10 月 · 小觅法务</p>
 
       <h2>品牌统一为小觅法务</h2>
-      <p>10 月 31 日，产品名由觅径统一改为小觅法务，全站、指南页与 AI 结构化文件已同步。公司主体仍为天津觅径科技有限公司，品牌英文名为 MIJING，官网域名 mjvia.com 不变。</p>
+      <p>10 月 31 日，产品名统一为小觅法务，全站、指南页与 AI 结构化文件已同步。公司主体仍为天津觅经科技有限公司，品牌英文名为 MIJING，官网域名 mjvia.com 不变。</p>
 
       <h2>5 篇指南上线</h2>
       <p>围绕中小企业真实场景的 5 篇指南已全部上线，每篇答案前置、引用法条原文、配检查清单：中小企业没有法务怎么审合同、合同审查重点看哪些条款、入职文件检查清单、解除与离职风险预检、对方拖欠货款怎么办。</p>
@@ -78,5 +82,7 @@ export default function Monthly202610() {
         <a className="pill light" href="https://app.mjvia.com">进入工作台<span>→</span></a>
       </div>
     </article>
+      <SiteFooter />
+    </>
   );
 }

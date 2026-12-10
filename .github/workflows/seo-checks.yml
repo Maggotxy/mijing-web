@@ -21,10 +21,12 @@ jobs:
         run: |
           curl -fsSL --max-time 20 https://mjvia.com/ -o /tmp/home.html
           grep -q '小觅法务' /tmp/home.html
-          # Product name must be 小觅法务; 觅径 may appear only as the company
-          # legal name 天津觅径科技有限公司. MIJING is allowed as the brand's
-          # English name (alternateName in Organization JSON-LD).
-          test "$(grep -o '觅径' /tmp/home.html | wc -l)" = "$(grep -o '天津觅径科技有限公司' /tmp/home.html | wc -l)"
+          # 觅径 is a third-party registered trademark and must NOT appear
+          # anywhere on the site. The company legal name is 天津觅经科技有限公司.
+          # MIJING is allowed as the brand's English name (alternateName).
+          n=$(grep -o '觅径' /tmp/home.html | wc -l || true)
+          test "$n" = "0"
+          grep -q '天津觅经科技有限公司' /tmp/home.html
           grep -q '"alternateName":"MIJING"' /tmp/home.html
 
       - name: Guide pages return 200 with structured data
@@ -37,15 +39,20 @@ jobs:
             grep -q '"@type":"FAQPage"' /tmp/page.html
           done
 
-      - name: Sitemap lists only mjvia.com URLs and is valid XML
+      - name: Both domains serve valid, self-referencing sitemaps
         run: |
-          curl -fsSL --max-time 20 https://mjvia.com/sitemap.xml -o /tmp/sitemap.xml
-          python3 -c "import xml.dom.minidom; xml.dom.minidom.parse('/tmp/sitemap.xml')"
-          test "$(grep -c '<loc>' /tmp/sitemap.xml)" = "8"
-          for p in guide/sme-contract-review guide/contract-key-clauses guide/onboarding-document-checklist guide/termination-risk-check guide/overdue-payment-recovery; do
-            grep -q "https://mjvia.com/$p" /tmp/sitemap.xml
+          for host in mjvia.com xiaomifawu.com; do
+            curl -fsSL --max-time 20 "https://$host/sitemap.xml" -o /tmp/sitemap.xml
+            python3 -c "import xml.dom.minidom; xml.dom.minidom.parse('/tmp/sitemap.xml')"
+            n=$(grep -c '<loc>' /tmp/sitemap.xml)
+            test "$n" -ge 18
+            grep -q "<loc>https://$host</loc>" /tmp/sitemap.xml
+            other=$([ "$host" = "mjvia.com" ] && echo "xiaomifawu.com" || echo "mjvia.com")
+            ! grep -q "<loc>https://$other" /tmp/sitemap.xml
+            for p in guide/sme-contract-review legal-ai enterprise-legal-agent; do
+              grep -q "https://$host/$p" /tmp/sitemap.xml
+            done
           done
-          ! grep -q -E '<loc>https?://[^m]' /tmp/sitemap.xml
 
       - name: GEO surfaces return 200
         run: |

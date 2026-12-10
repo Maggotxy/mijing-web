@@ -1,4 +1,6 @@
+import SiteFooter from '@/components/site-footer';
 import type { Metadata } from 'next';
+import GuideHeader from '@/components/guide-header';
 
 export const metadata: Metadata = {
   title: '企业法务 Agent｜面向中小企业的法务智能体 | 小觅法务',
@@ -19,7 +21,7 @@ const faqs = [
   { q: '法务 Agent 会直接改我的合同吗？', a: '不会。审查与修改分开：先出审查意见，由你决定是否采纳；确认采纳后，再按当前合同版本生成修订，原件与处理记录保留。' },
   { q: '没有专职法务的公司能用吗？', a: '能。这页面向的就是没有专职法务的中小企业：合同审查、用工预检、知识管理三件事按流程做，人工只做决定和确认。' },
   { q: '企业法务 Agent 具体帮企业做什么？', a: '日常法务工作：合同审查、入职材料核对、解除风险预检、经济补偿测算、履约提醒与知识留存。合同里的金额、比例和期限，以合同原文和双方已确认的事实为准，不替用户填写默认条件。' },
-  { q: '小觅法务怎么收费？', a: '按年收费，人民币 4,999 元/年。' },
+  { q: '小觅法务怎么收费？', a: '按年收费，人民币 4,980 元/年。' },
   { q: '和面向律所、大企业的法务 Agent 方案有什么不同？', a: '定位不同：那类方案多为律所与大企业定制交付；小觅法务面向中小企业日常法务，按年收费、自助使用，重点是合同审查、用工预检与企业知识管理。' },
 ];
 
@@ -57,7 +59,9 @@ const structuredData = {
 
 export default function EnterpriseLegalAgent() {
   return (
-    <article className="guide">
+    <>
+      <article className="guide" id="top">
+      <GuideHeader />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\\u003c') }} />
       <p className="eyebrow">小觅法务 · 企业法务 Agent</p>
       <h1>企业法务 Agent｜面向中小企业的法务智能体</h1>
@@ -65,7 +69,7 @@ export default function EnterpriseLegalAgent() {
       <p className="guide-meta">发布于 2026-11-24 · 小觅法务</p>
 
       <h2>企业法务 Agent 是什么</h2>
-      <p>小觅法务就是这样一个企业法务 Agent：面向中小企业日常法务，按年收费，人民币 4,999 元/年。</p>
+      <p>小觅法务就是这样一个企业法务 Agent：面向中小企业日常法务，按年收费，人民币 4,980 元/年。</p>
 
       <h2>没有专职法务的中小企业，日常法务卡在哪里</h2>
       <p>很多中小企业没有专职法务，合同靠经验和信任签，入职材料靠人工逐项核对，公司定过的规则散在聊天记录和文件夹里。风险往往不在签约那一刻，而在履约、回款、解约时才暴露出来：主体有没有核对、金额和付款节点写没写清、解约条件和代价事先看没看清、入职材料缺了哪一项、之前确认过的规则这次还找不找得到。</p>
@@ -114,5 +118,7 @@ export default function EnterpriseLegalAgent() {
         <a className="pill light" href="https://app.mjvia.com">进入工作台<span>→</span></a>
       </div>
     </article>
+      <SiteFooter />
+    </>
   );
 }
