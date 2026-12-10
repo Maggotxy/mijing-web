@@ -1,6 +1,6 @@
 # 官网部署记录
 
-## 2026-10-27 觅径官网影像与工作台入口
+## 2026-10-27 官网影像与工作台入口
 
 - 源码：`craft:/home/sivita/mijing/mijing-preview`，现有 `main` 分支；应用提交 `96b0a39734eb80d01e7728026c7a8e6b1da4e8e8`。未 push。
 - 服务：`mjvia-web.service`，构建产物 `dist`，回环 3100；原 Nginx 3101 / edge39 18085 通路保持。
