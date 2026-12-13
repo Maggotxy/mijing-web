@@ -438,7 +438,7 @@ export default function Home() {
           <div className="hero-content">
             <h1><span className="hero-brand-line">小觅法务</span><span>纷繁之中，</span><span>自有明径。</span></h1>
             <div className="hero-bottom">
-              <p>小觅法务，天津觅径科技有限公司的企业法律智能体。</p>
+              <p>小觅法务，天津觅径科技有限公司自研企业法律智能体。</p>
               <a href="#approach" className="pill light">
                 探索小觅法务{' '}
                 <span>
