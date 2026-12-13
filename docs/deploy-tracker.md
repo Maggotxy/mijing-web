@@ -74,3 +74,17 @@
 sitemap.xml 实际由 jumphost39 的 Caddy 从 /srv/docker/nas-tunnel/seo/sitemap-mjvia.com.xml 提供（该目录以 ro 挂载进 caddy 容器，写入需另起临时容器 rw 挂载同一宿主目录），已由 28 条增至 29 条，含 /demo。craft 上 /var/www/seo/sitemap.xml 同步为同一份。
 
 验证：公网 /demo、/contact、/pricing、/privacy 均 200；用真实 Chrome 在 390px 视口填完整表单提交，返回成功态，leads.jsonl 落盘字段正确（source.path=/demo），测试记录已删除，当前 0 条。
+
+## 2026-12-13 19:45｜预约演示接入企业微信推送（自建应用 + 固定出口 IP）
+
+收集端 ~/mjvia/demo-collector.js 增加多通道通知：wecomapp（企业微信自建应用）、wecom（群机器人）、feishu、dingtalk、slack、serverchan、pushplus、wxpusher。凭据放 /home/sivita/mjvia/demo-notify.env（600），经 systemd drop-in EnvironmentFile 注入，不进仓库。
+
+企业微信参数：CorpID ww82e1963ca612a7a9、AgentId 1000002、touser=@all。
+
+关键坑与解法：
+1. 自建应用发消息报 60020「not allow to access from your ip」。企业微信按来源 IP 校验，必须先在应用里配「企业可信IP」。
+2. craft 直连出口是办公宽带 221.198.238.204，会漂。改为经 39 出网：新建 mjvia-wecom-tunnel.service，`ssh -N -L 127.0.0.1:18443:qyapi.weixin.qq.com:443 bei@39.106.166.185`；collector 用 DEMO_WECOM_PROXY=127.0.0.1:18443 把 qyapi 请求走这条隧道，SNI/Host 仍为 qyapi.weixin.qq.com。企业微信看到的源 IP 变成固定值 39.106.166.185。
+3. 配可信IP 前需先完成域名归属认证：把 WW_verify_TZGZTUZf4dFqqwrh.txt（16 字节，无换行）放 /var/www/seo/，nginx 通用验证规则扩展为含 `WW_verify_[A-Za-z0-9]+\.txt`。
+4. 可信IP 保存后约 30 秒才生效，立即重试仍报 60020，等半分钟再试即可。
+
+验证：POST https://mjvia.com/api/demo 真实提交 → 200，JSONL 落盘字段完整（source.path=/demo），企业微信返回 msgid，手机端收到消息。测试记录已删除，当前 0 条。ops/nginx-mjvia-site.conf 已与线上同步（此前缺 www 跳转、通用验证规则，且残留已废弃的 /about alias）。
