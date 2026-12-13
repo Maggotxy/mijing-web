@@ -125,6 +125,9 @@ export default function Pricing() {
             <li>面向团队自助使用，不强制实施与定制交付</li>
           </ul>
         </div>
+        <p className="price-demo-note">
+          想先看一遍再决定？<a href="/demo">预约 15–20 分钟演示，用你自己的合同走一遍 →</a>
+        </p>
 
       </section>
 

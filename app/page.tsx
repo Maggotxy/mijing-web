@@ -661,12 +661,20 @@ export default function Home() {
               <p>你公司的日常法务，小觅法务能帮到哪一步？</p>
               <p>进入工作台，从一份合同开始，了解与你业务相关的使用方式。</p>
             </div>
-            <a className="pill" href="https://app.mjvia.com">
-              进入工作台{' '}
-              <span>
-                <ArrowUpRight size={18} />
-              </span>
-            </a>
+            <div className="closing-actions">
+              <a className="pill" href="https://app.mjvia.com">
+                进入工作台{' '}
+                <span>
+                  <ArrowUpRight size={18} />
+                </span>
+              </a>
+              <a className="pill light" href="/demo">
+                预约演示{' '}
+                <span>
+                  <ArrowUpRight size={18} />
+                </span>
+              </a>
+            </div>
           </div>
           <div className="closing-line" aria-hidden="true">
             <span />

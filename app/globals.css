@@ -270,3 +270,49 @@
 /* 首页 H1 品牌词：视觉上作为 slogan 上方的小标签，同时让 H1 含品牌词 */
 .hero h1 span.hero-brand-line{display:block;font-size:clamp(12px,1.05vw,15px);letter-spacing:.42em;text-indent:.42em;opacity:.85;margin-bottom:clamp(14px,1.6vh,22px);font-weight:400}
 @media(max-width:760px){.hero h1 span.hero-brand-line{font-size:12px;letter-spacing:.36em;text-indent:.36em;margin-bottom:12px}}
+
+/* 预约演示页（/demo）：表单。字段全部用 .demo- 前缀，避免与 .guide 正文样式打架 */
+.demo-form{margin-top:34px;display:grid;gap:26px}
+.demo-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.demo-field{display:grid;gap:9px;min-width:0}
+.demo-field label{font-size:15px;font-weight:700;color:var(--ink);line-height:1.6}
+.demo-req{color:#9c2b2b;margin-left:3px;font-weight:700}
+.demo-field input[type=text],.demo-field input[type=tel],.demo-field input[type=email],.demo-field textarea{width:100%;padding:13px 15px;border:1px solid var(--border);border-radius:8px;font:inherit;font-size:16px;line-height:1.7;color:var(--ink);background:#fff;transition:border-color .2s}
+.demo-field input:focus,.demo-field textarea:focus{outline:2px solid var(--ring);outline-offset:2px;border-color:var(--ring)}
+.demo-field textarea{resize:vertical;min-height:96px}
+.demo-field input::placeholder,.demo-field textarea::placeholder{color:#9b9c95}
+.demo-question{border:0;padding:0;margin:0;min-width:0}
+.demo-question legend{font-size:15px;font-weight:700;color:var(--ink);line-height:1.6;padding:0;margin-bottom:11px}
+.demo-options{display:flex;flex-wrap:wrap;gap:9px}
+.demo-option{display:inline-flex;align-items:center;gap:9px;padding:11px 15px;border:1px solid var(--border);border-radius:40px;font-size:15px;line-height:1.5;color:var(--body-text);cursor:pointer;transition:border-color .2s,background .2s}
+.demo-option:hover{border-color:var(--ring);background:var(--stone)}
+.demo-option:has(input:checked){border-color:var(--green);background:var(--stone);color:var(--ink)}
+.demo-option input{accent-color:var(--green);width:16px;height:16px;flex-shrink:0}
+.demo-consent{display:flex;gap:11px;align-items:flex-start;font-size:14px;line-height:1.85;color:var(--body-text);cursor:pointer}
+.demo-consent input{margin-top:4px;accent-color:var(--green);width:17px;height:17px;flex-shrink:0}
+.demo-consent a{text-decoration:underline}
+.demo-hp{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;overflow:hidden!important;opacity:0!important}
+.demo-submit{justify-self:start;display:inline-flex;align-items:center;gap:10px;padding:14px 36px;border-radius:40px;background:var(--green);color:#fff;font-size:16px;transition:background .25s,transform .25s}
+.demo-submit:hover:not(:disabled){background:#183d2a;transform:translateY(-2px)}
+.demo-submit:disabled{opacity:.6;cursor:wait}
+/* 提示文字在 .guide 作用域内，必须带 .guide 前缀才压得过 .guide p */
+.guide .demo-note{font-size:13px;color:var(--muted-foreground);line-height:1.9;margin-top:0}
+.guide .demo-error{color:#9c2b2b;font-size:15px;line-height:1.8;margin:0}
+.demo-done{margin-top:34px;padding:34px;background:var(--stone);border-radius:8px}
+.guide .demo-done h2{margin:0 0 10px;font-size:26px;line-height:1.4}
+.guide .demo-done p{margin-top:10px}
+.demo-done a{text-decoration:underline}
+@media(max-width:760px){.demo-row{grid-template-columns:1fr;gap:22px}.demo-submit{justify-self:stretch;justify-content:center}.demo-option{padding:11px 13px;font-size:14px}}
+
+/* 预约演示入口：首页结尾双按钮 */
+.closing-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:37px}
+.closing-actions .pill{margin-top:0}
+/* 价格页：价格卡下方的演示入口 */
+.price-demo-note{margin-top:16px;font-size:14px;line-height:1.9;color:var(--muted-foreground)}
+.price-demo-note a{color:var(--green);border-bottom:1px solid var(--border);padding-bottom:1px}
+.price-demo-note a:hover{border-bottom-color:var(--green)}
+/* 联系页：预约演示卡片 */
+.contact-demo{margin-top:28px;padding:26px 28px;background:var(--stone);border-radius:8px}
+.guide .contact-demo p{font-size:15px;line-height:1.9;margin:0}
+.guide .contact-demo .pill{margin-top:16px}
+@media(max-width:760px){.contact-demo{padding:22px 20px}}

@@ -6,6 +6,7 @@ const DEFAULT_NAV = (
     <a href="/product">产品</a>
     <a href="/pricing">价格</a>
     <a href="/guide">指南</a>
+    <a href="/demo">预约演示</a>
     <a href="/contact">联系</a>
   </>
 );
@@ -49,6 +50,7 @@ export default function SiteFooter({ nav }: { nav?: ReactNode }) {
           <a href="/about">关于小觅法务</a>
           <a href="/product">产品介绍</a>
           <a href="/pricing">价格</a>
+          <a href="/demo">预约演示</a>
           <a href="/contact">联系我们</a>
           <a href="/privacy">隐私政策</a>
           <a href="/terms">服务条款</a>

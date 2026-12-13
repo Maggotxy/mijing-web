@@ -8,6 +8,7 @@ const publishedDec2 = new Date('2026-12-02T00:00:00+08:00');
 const publishedDec5 = new Date('2026-12-05T00:00:00+08:00');
 const publishedDec6 = new Date('2026-12-06T00:00:00+08:00');
 const publishedDec10 = new Date('2026-12-10T00:00:00+08:00');
+const publishedDec13 = new Date('2026-12-13T00:00:00+08:00');
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
@@ -130,6 +131,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: publishedDec6,
       changeFrequency: 'weekly',
       priority: 0.8,
+    },
+    {
+      url: 'https://mjvia.com/demo',
+      lastModified: publishedDec13,
+      changeFrequency: 'monthly',
+      priority: 0.9,
     },
     {
       url: 'https://mjvia.com/contact',

@@ -21,6 +21,7 @@ export default function GuideHeader() {
         <a href="/product">产品</a>
         <a href="/pricing">价格</a>
         <a href="/guide">指南</a>
+        <a href="/demo">预约演示</a>
         <a href="/contact">联系</a>
       </nav>
     </header>
