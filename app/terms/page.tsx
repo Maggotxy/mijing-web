@@ -4,7 +4,7 @@ import GuideHeader from '@/components/guide-header';
 
 const title = '服务条款｜使用规范、AI 输出说明与责任边界 | 小觅法务';
 const description =
-  '小觅法务服务条款：服务内容、账号与安全、使用规范、AI 输出说明、费用、知识产权、责任限制与争议解决。运营主体为天津觅经科技有限公司。';
+  '小觅法务服务条款：服务内容、账号与安全、使用规范、AI 输出说明、费用、知识产权、责任限制与争议解决。运营主体为天津觅径科技有限公司。';
 
 export const metadata: Metadata = {
   title,
@@ -56,7 +56,7 @@ export default function Terms() {
       <p className="eyebrow">小觅法务 · 服务条款</p>
       <h1>服务条款</h1>
       <p className="lede">
-        本条款是你与小觅法务运营方天津觅经科技有限公司之间就使用本网站与产品达成的约定。注册、登录或使用产品，即表示你已阅读并同意本条款。
+        本条款是你与小觅法务运营方天津觅径科技有限公司之间就使用本网站与产品达成的约定。注册、登录或使用产品，即表示你已阅读并同意本条款。
       </p>
       <p className="guide-meta">更新于 2026-12-05 · 自更新之日起生效</p>
 
@@ -112,7 +112,7 @@ export default function Terms() {
 
       <h2>十、联系我们</h2>
       <p>
-        对本条款有疑问，可拨打 <a href="tel:+8616600058831">166 0005 8831</a> 或 <a href="tel:+8618622134666">186 2213 4666</a>（工作日 9:00–18:00），或发送邮件至 <a href="mailto:support@mjvia.com">support@mjvia.com</a>，或查看<a href="/contact">联系我们</a>页面。运营主体：天津觅经科技有限公司。
+        对本条款有疑问，可拨打 <a href="tel:+8616600058831">166 0005 8831</a> 或 <a href="tel:+8618622134666">186 2213 4666</a>（工作日 9:00–18:00），或发送邮件至 <a href="mailto:support@mjvia.com">support@mjvia.com</a>，或查看<a href="/contact">联系我们</a>页面。运营主体：天津觅径科技有限公司。
       </p>
 
       <nav className="guide-nav" aria-label="相关页面">

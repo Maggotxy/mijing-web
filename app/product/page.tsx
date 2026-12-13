@@ -110,7 +110,7 @@ export default function Product() {
           小觅法务是面向中小企业的企业法务 AI。三件事：合同先审清再签，用工材料先核对再办，公司的规则和记录留下来。
           没有专职法务，也能把这几件事做得有依据、可复核。
         </p>
-        <p className="guide-meta">天津觅经科技有限公司 · 按年收费 4,980 元/年</p>
+        <p className="guide-meta">天津觅径科技有限公司 · 按年收费 4,980 元/年</p>
       </div>
 
       <section>

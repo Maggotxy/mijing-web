@@ -2,9 +2,9 @@ import SiteFooter from '@/components/site-footer';
 import type { Metadata } from 'next';
 import GuideHeader from '@/components/guide-header';
 
-const title = '联系我们｜小觅法务 · 天津觅经科技有限公司';
+const title = '联系我们｜小觅法务 · 天津觅径科技有限公司';
 const description =
-  '小觅法务联系方式：电话 166 0005 8831 / 186 2213 4666，微信 xmfw0707（工作日 9:00–18:00）。产品咨询、企业采购与开票、隐私与数据请求，可直接联系天津觅经科技有限公司。';
+  '小觅法务联系方式：电话 166 0005 8831 / 186 2213 4666，微信 xmfw0707（工作日 9:00–18:00）。产品咨询、企业采购与开票、隐私与数据请求，可直接联系天津觅径科技有限公司。';
 
 export const metadata: Metadata = {
   title,
@@ -36,7 +36,7 @@ const structuredData = {
         '@type': 'Organization',
         '@id': 'https://mjvia.com/#organization',
         name: '小觅法务',
-        legalName: '天津觅经科技有限公司',
+        legalName: '天津觅径科技有限公司',
         url: 'https://mjvia.com/',
         contactPoint: {
           '@type': 'ContactPoint',
@@ -70,9 +70,9 @@ export default function Contact() {
       <p className="eyebrow">小觅法务 · 联系</p>
       <h1>联系我们</h1>
       <p className="lede">
-        产品咨询、合同审查使用中的问题、企业采购与开票、隐私与数据相关请求，都可以直接联系小觅法务团队。我们由天津觅经科技有限公司运营。
+        产品咨询、合同审查使用中的问题、企业采购与开票、隐私与数据相关请求，都可以直接联系小觅法务团队。我们由天津觅径科技有限公司运营。
       </p>
-      <p className="guide-meta">更新于 2026-12-06 · 天津觅经科技有限公司</p>
+      <p className="guide-meta">更新于 2026-12-06 · 天津觅径科技有限公司</p>
 
       <h2>电话</h2>
       <p className="contact-phones">
@@ -105,7 +105,7 @@ export default function Contact() {
 
       <h2>运营主体与备案</h2>
       <p>
-        小觅法务由天津觅经科技有限公司运营，办公地点在天津市。网站备案号：
+        小觅法务由天津觅径科技有限公司运营，办公地点在天津市。网站备案号：
         <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">
           津ICP备2026009754号-2
         </a>

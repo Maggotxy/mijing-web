@@ -4,7 +4,7 @@ import GuideHeader from '@/components/guide-header';
 
 const title = '隐私政策｜信息收集、保存与你的权利 | 小觅法务';
 const description =
-  '小觅法务隐私政策：说明我们收集哪些信息、如何使用与保存、如何共享、你的权利与行使方式。运营主体为天津觅经科技有限公司。';
+  '小觅法务隐私政策：说明我们收集哪些信息、如何使用与保存、如何共享、你的权利与行使方式。运营主体为天津觅径科技有限公司。';
 
 export const metadata: Metadata = {
   title,
@@ -56,7 +56,7 @@ export default function Privacy() {
       <p className="eyebrow">小觅法务 · 隐私政策</p>
       <h1>隐私政策</h1>
       <p className="lede">
-        本政策说明小觅法务（以下称「我们」）在你使用本网站与产品时如何处理你的信息。小觅法务由天津觅经科技有限公司运营。
+        本政策说明小觅法务（以下称「我们」）在你使用本网站与产品时如何处理你的信息。小觅法务由天津觅径科技有限公司运营。
       </p>
       <p className="guide-meta">更新于 2026-12-05 · 自更新之日起生效</p>
 
@@ -112,7 +112,7 @@ export default function Privacy() {
 
       <h2>九、联系我们</h2>
       <p>
-        与个人信息相关的问题、请求与投诉，可拨打 <a href="tel:+8616600058831">166 0005 8831</a> 或 <a href="tel:+8618622134666">186 2213 4666</a>（工作日 9:00–18:00），或发送邮件至 <a href="mailto:support@mjvia.com">support@mjvia.com</a>，或查看<a href="/contact">联系我们</a>页面。运营主体：天津觅经科技有限公司。
+        与个人信息相关的问题、请求与投诉，可拨打 <a href="tel:+8616600058831">166 0005 8831</a> 或 <a href="tel:+8618622134666">186 2213 4666</a>（工作日 9:00–18:00），或发送邮件至 <a href="mailto:support@mjvia.com">support@mjvia.com</a>，或查看<a href="/contact">联系我们</a>页面。运营主体：天津觅径科技有限公司。
       </p>
 
       <nav className="guide-nav" aria-label="相关页面">

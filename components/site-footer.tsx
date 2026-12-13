@@ -64,7 +64,7 @@ export default function SiteFooter({ nav }: { nav?: ReactNode }) {
           <span>微信 xmfw0707</span>
           <span>邮箱 <a href="mailto:support@mjvia.com">support@mjvia.com</a></span>
           <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">津ICP备2026009754号-2</a>
-          <span>天津觅经科技有限公司</span>
+          <span>天津觅径科技有限公司</span>
         </p>
       </div>
     </footer>
