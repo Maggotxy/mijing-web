@@ -57,10 +57,6 @@ export default function Demo() {
         />
         <p className="eyebrow">小觅法务 · 预约演示</p>
         <h1>预约演示</h1>
-        <p className="lede">
-          用你手上的一份真实合同，15–20 分钟看完合同审查、修订、起草和履约提醒的全过程。不用注册，也不用先付款。
-        </p>
-
         <DemoForm />
 
         <nav className="guide-nav" aria-label="相关链接">

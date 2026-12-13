@@ -219,9 +219,6 @@ export default function DemoForm() {
       <button type="submit" className="demo-submit" disabled={status === 'sending'}>
         {status === 'sending' ? '提交中…' : '提交，预约演示'}
       </button>
-      <p className="demo-note">
-        演示约 15–20 分钟，用你手上的一份真实合同走一遍，不用注册、不用先付款。工作日提交一般当天回复。
-      </p>
     </form>
   );
 }
