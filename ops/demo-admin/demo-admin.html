@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>预约线索 · 小觅法务</title>
+<style>
+:root{
+  --paper:#fff;--stone:#f3f2ee;--ink:#20211f;--body:#494a46;--muted:#64655f;
+  --border:#d9d8d2;--green:#294e3c;--ring:#497357;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--stone);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','HarmonyOS Sans SC','MiSans','Source Han Sans SC','Noto Sans SC','Microsoft YaHei',Arial,sans-serif;
+  font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--green);text-decoration:none}
+button{font:inherit;cursor:pointer;border:0}
+.wrap{max-width:1180px;margin:0 auto;padding:24px 20px 60px}
+header.top{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+h1{font-size:22px;font-weight:700;letter-spacing:.02em;margin:0}
+h1 small{font-size:13px;font-weight:400;color:var(--muted);margin-left:8px;letter-spacing:0}
+.updated{font-size:12px;color:var(--muted)}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:20px}
+.card{background:var(--paper);border:1px solid var(--border);border-radius:10px;padding:16px 18px}
+.card .label{font-size:12px;color:var(--muted);letter-spacing:.06em}
+.card .num{font-size:28px;font-weight:700;line-height:1.2;margin-top:6px;font-variant-numeric:tabular-nums}
+.card .num span{font-size:13px;font-weight:400;color:var(--muted);margin-left:4px}
+
+.bars{background:var(--paper);border:1px solid var(--border);border-radius:10px;padding:16px 18px 12px;margin-bottom:20px}
+.bars h2{font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.06em;margin:0 0 12px}
+.bar-row{display:grid;grid-template-columns:56px 1fr 34px;align-items:center;gap:10px;font-size:12px;color:var(--body);margin-bottom:6px}
+.bar-track{height:14px;background:var(--stone);border-radius:4px;overflow:hidden}
+.bar-fill{height:100%;background:var(--green);border-radius:4px;min-width:2px;transition:width .4s}
+.bar-row b{text-align:right;font-variant-numeric:tabular-nums;color:var(--ink);font-weight:600}
+
+.toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+.search{flex:1;min-width:200px;position:relative}
+.search input{width:100%;padding:10px 14px;border:1px solid var(--border);border-radius:8px;background:var(--paper);
+  font:inherit;font-size:14px;color:var(--ink)}
+.search input:focus{outline:2px solid var(--ring);outline-offset:1px;border-color:var(--ring)}
+.btn{display:inline-flex;align-items:center;gap:7px;padding:10px 16px;border-radius:8px;background:var(--green);color:#fff;font-size:14px;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#183d2a}
+.btn.ghost{background:var(--paper);color:var(--ink);border:1px solid var(--border)}
+.btn.ghost:hover{background:#eceae4}
+
+.list{background:var(--paper);border:1px solid var(--border);border-radius:10px;overflow:hidden}
+.row{border-bottom:1px solid var(--border);padding:14px 18px;display:grid;grid-template-columns:150px 1fr auto;gap:14px;align-items:start}
+.row:last-child{border-bottom:0}
+.row:hover{background:#faf9f6}
+.when{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:2px}
+.who{font-weight:700;font-size:15px}
+.who .co{font-weight:400;color:var(--body);font-size:14px;margin-left:8px}
+.meta{font-size:13px;color:var(--muted);margin-top:4px;display:flex;flex-wrap:wrap;gap:4px 14px}
+.meta b{font-weight:600;color:var(--body)}
+.tag{display:inline-block;padding:1px 8px;border-radius:20px;background:var(--stone);border:1px solid var(--border);font-size:12px;color:var(--body);margin:0 4px 4px 0}
+.note{margin-top:8px;padding:10px 12px;background:var(--stone);border-radius:6px;font-size:13px;color:var(--body);white-space:pre-wrap;word-break:break-word}
+.act{display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.act a,.act button{font-size:12px;color:var(--green);background:none;padding:4px 0;border-bottom:1px solid transparent}
+.act a:hover,.act button:hover{border-bottom-color:var(--green)}
+.empty{padding:60px 20px;text-align:center;color:var(--muted)}
+.empty b{display:block;font-size:16px;color:var(--ink);margin-bottom:6px}
+.foot{margin-top:18px;font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media(max-width:820px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .row{grid-template-columns:1fr;gap:8px}
+  .when{padding-top:0}
+  .act{flex-direction:row;align-items:center;gap:16px;justify-content:flex-start}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>预约线索<small>小觅法务 · 内部看板</small></h1>
+    <div class="updated" id="updated">加载中…</div>
+  </header>
+
+  <section class="stats">
+    <div class="card"><div class="label">总计</div><div class="num" id="s-total">—</div></div>
+    <div class="card"><div class="label">今天</div><div class="num" id="s-today">—</div></div>
+    <div class="card"><div class="label">近 7 天</div><div class="num" id="s-week">—</div></div>
+    <div class="card"><div class="label">最近一条</div><div class="num" id="s-last" style="font-size:16px;font-weight:600">—</div></div>
+  </section>
+
+  <section class="bars">
+    <h2>最近 7 天每天收到</h2>
+    <div id="bars"></div>
+  </section>
+
+  <div class="toolbar">
+    <div class="search"><input id="q" type="search" placeholder="搜姓名、公司、手机、备注…" autocomplete="off"></div>
+    <button class="btn ghost" id="refresh">刷新</button>
+    <a class="btn" id="export" href="/admin/demo/api/export.csv">导出 CSV</a>
+  </div>
+
+  <div class="list" id="list"><div class="empty">加载中…</div></div>
+
+  <div class="foot">
+    <span>数据来自服务器 <code>~/mjvia/demo-data/leads.jsonl</code>，只含你主动提交表单的客户信息。</span>
+    <span id="count"></span>
+  </div>
+</div>
+
+<script>
+(function(){
+  var q = document.getElementById('q');
+  var listEl = document.getElementById('list');
+  var timer = null;
+
+  function fmtTime(iso){
+    var d = new Date(iso);
+    var t = new Date(d.getTime() + 8*3600*1000);
+    var p = function(n){ return n < 10 ? '0'+n : ''+n; };
+    return t.getUTCFullYear()+'-'+p(t.getUTCMonth()+1)+'-'+p(t.getUTCDate())+' '+p(t.getUTCHours())+':'+p(t.getUTCMinutes());
+  }
+  function esc(s){
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+
+  function renderBars(byDay){
+    var max = 1;
+    byDay.forEach(function(d){ if (d.count > max) max = d.count; });
+    document.getElementById('bars').innerHTML = byDay.map(function(d){
+      var w = Math.round(d.count / max * 100);
+      return '<div class="bar-row"><span>'+esc(d.date.slice(5))+'</span>'+
+             '<div class="bar-track"><div class="bar-fill" style="width:'+w+'%"></div></div>'+
+             '<b>'+d.count+'</b></div>';
+    }).join('') || '<div class="empty" style="padding:20px 0">最近 7 天没有新预约</div>';
+  }
+
+  function render(data){
+    document.getElementById('s-total').textContent = data.stats.total;
+    document.getElementById('s-today').textContent = data.stats.today;
+    document.getElementById('s-week').textContent = data.stats.last7;
+    document.getElementById('s-last').textContent = data.stats.lastAt ? fmtTime(data.stats.lastAt).slice(5) : '—';
+    renderBars(data.stats.byDay);
+
+    var items = data.items;
+    document.getElementById('count').textContent = items.length + ' 条' + (q.value ? '（已筛选）' : '');
+    document.getElementById('updated').textContent = '更新于 ' + new Date().toLocaleTimeString('zh-CN', {hour12:false});
+
+    if (!items.length){
+      listEl.innerHTML = '<div class="empty"><b>'+(q.value ? '没有匹配的记录' : '还没有人预约')+'</b>'+
+        (q.value ? '换个关键词试试' : '有人提交 /demo 表单后，这里就会出现')+'</div>';
+      return;
+    }
+
+    listEl.innerHTML = items.map(function(it){
+      var tags = (it.focus || []).map(function(f){ return '<span class="tag">'+esc(f)+'</span>'; }).join('');
+      var tel = String(it.phone || '').replace(/[^0-9]/g,'');
+      return '<div class="row">'+
+        '<div class="when">'+esc(fmtTime(it.received_at))+'</div>'+
+        '<div>'+
+          '<div class="who">'+esc(it.name)+'<span class="co">'+esc(it.company)+'</span></div>'+
+          '<div class="meta">'+
+            '<span>手机 <b>'+esc(it.phone)+'</b></span>'+
+            (it.email ? '<span>邮箱 '+esc(it.email)+'</span>' : '')+
+            '<span>'+esc(it.scale)+'</span>'+
+            '<span>'+esc(it.industry)+'</span>'+
+            (it.slot ? '<span>期望 '+esc(it.slot)+'</span>' : '')+
+          '</div>'+
+          (tags ? '<div style="margin-top:6px">'+tags+'</div>' : '')+
+          (it.note ? '<div class="note">'+esc(it.note)+'</div>' : '')+
+        '</div>'+
+        '<div class="act">'+
+          (tel ? '<a href="tel:'+tel+'">拨打</a>' : '')+
+          '<button data-copy="'+esc(it.phone)+'">复制手机号</button>'+
+        '</div>'+
+      '</div>';
+    }).join('');
+  }
+
+  function load(){
+    var url = '/admin/demo/api/data?limit=300' + (q.value ? '&q=' + encodeURIComponent(q.value) : '');
+    fetch(url, {cache:'no-store'}).then(function(r){
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    }).then(render).catch(function(e){
+      listEl.innerHTML = '<div class="empty"><b>读取失败</b>'+esc(e.message)+'</div>';
+    });
+  }
+
+  q.addEventListener('input', function(){
+    clearTimeout(timer);
+    timer = setTimeout(load, 250);
+  });
+  document.getElementById('refresh').addEventListener('click', load);
+  listEl.addEventListener('click', function(e){
+    var b = e.target.closest('[data-copy]');
+    if (!b) return;
+    var v = b.getAttribute('data-copy');
+    if (navigator.clipboard) navigator.clipboard.writeText(v).then(function(){
+      var old = b.textContent; b.textContent = '已复制'; setTimeout(function(){ b.textContent = old; }, 1200);
+    });
+  });
+  load();
+  setInterval(load, 60000);
+})();
+</script>
+</body>
+</html>
