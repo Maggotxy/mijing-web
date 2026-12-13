@@ -64,3 +64,13 @@
 ## 2026-12-09｜微信公众号 JS 接口安全域名校验
 
 将用户提供的 MP_verify_Tly2y05S7hBm2X9e.txt 放置于官网 public/ 与当前运行的 dist/client/。公网 mjvia.com 根路径 HTTPS 直返 200，响应与原件逐字节一致。未修改代理、重启服务或提交微信后台设置。
+
+## 2026-12-13 18:15｜新增 /demo 预约演示页与独立收集通道
+
+新增 app/demo（page.tsx + demo-form.tsx），字段为姓名、公司名称、手机号、邮箱、公司规模、所属行业、关注项、期望时间、补充说明、同意勾选；前端带蜜罐与 utm/referrer 采集。收集端为新服务 mjvia-demo.service（~/mjvia/demo-collector.js，127.0.0.1:3104），数据落 ~/mjvia/demo-data/leads.jsonl，含手机号校验与日志脱敏、同号 10 分钟去重、IP 限流 5 次/分、可选企业微信/飞书 webhook（DEMO_WEBHOOK）。nginx 新增 location = /api/demo 反代 3104，/api/survey 与 3100 规则未动。
+
+入口：首页结尾双按钮（closing-actions）、/contact 顶部卡片、/pricing 价格卡下方链接、页脚与内容页导航、sitemap.ts。隐私政策「一、我们收集哪些信息」由四类改为五类，补「预约与咨询信息」。
+
+sitemap.xml 实际由 jumphost39 的 Caddy 从 /srv/docker/nas-tunnel/seo/sitemap-mjvia.com.xml 提供（该目录以 ro 挂载进 caddy 容器，写入需另起临时容器 rw 挂载同一宿主目录），已由 28 条增至 29 条，含 /demo。craft 上 /var/www/seo/sitemap.xml 同步为同一份。
+
+验证：公网 /demo、/contact、/pricing、/privacy 均 200；用真实 Chrome 在 390px 视口填完整表单提交，返回成功态，leads.jsonl 落盘字段正确（source.path=/demo），测试记录已删除，当前 0 条。
