@@ -97,3 +97,13 @@ sitemap.xml 实际由 jumphost39 的 Caddy 从 /srv/docker/nas-tunnel/seo/sitema
 - 11 篇法律指南新增“法规来源与核对”，统一链接国家法律法规数据库并标注 2026-12-14 核对日期；保留原有 publication date，不把历史月报旧价格当作当前价格。
 - 新增入库的 `public/ai/summary.json`、`faq.json`、`service.json` 与 `ai-catalog.json`，同步 llms.txt、llms-full.txt、ai.txt、RSS 与 manifest；robots 显式放行 Claude-Agent 等搜索/助手爬虫。
 - 验证：craft 定向 oxlint 0 警告/0 错误，vinext 构建通过，`mjvia-web.service` active；nginx `-t` 通过并 reload，Caddy `validate`/`reload` 通过。公网 29 个 sitemap URL 均 200，标题/描述/H1/canonical/JSON-LD 审计 0 问题，11 篇指南均含官方来源链接；robots/sitemap/ai-catalog 返回 200 且缓存头单一，www 与拼音域跳转正确。桌面、390px 手机首页及法律指南整页实看正常。29 个 URL 已通过 IndexNow 提交（HTTP 200）。
+
+## 2026-12-14｜推广运营期 SEO 增强与自动化上线
+
+- 安装并启用 SEO/GEO Skills：`seo-audit`、`ai-seo`、`schema`、`analytics`、`conversion-tracking`、`web-quality-audit`、`vercel-optimize`。
+- 新增 `/use-cases` 与采购、销售、服务、租赁四个场景页，补齐 `Service/FAQ/Breadcrumb` 结构化数据、sitemap、AI 目录、llms、页脚与产品页内链；sitemap 由 29 条增至 34 条。
+- 新增可选 Umami 分析与转化事件：工作台、预约、电话、邮件点击，以及预约/问卷成功事件；未配置环境变量时不加载第三方脚本。
+- 新增 `npm run seo:submit` 与每周 IndexNow 工作流；SEO CI 修正主体名称，并加入 ai-catalog 与 Lighthouse 可访问性检查。
+- 修复章节编号对比度，图片与视频缓存延长至 30 天；本地 Lighthouse 性能 98、可访问性 100、最佳实践 100、SEO 100。
+- 发布前 craft 存在未提交改版 WIP，经用户确认先 stash 保存，仅构建本次 SEO 改动；发布后恢复 WIP，不覆盖在途改版。
+- 验证：craft 定向 oxlint 0 警告/0 错误、vinext 构建通过、`mjvia-web.service` active、nginx `-t`/reload 通过；公网 34 个 sitemap URL 与 48 个内链均 200，元数据/JSON-LD/canonical 审计 0 问题，场景页桌面与手机实看正常。

@@ -64,6 +64,11 @@
 - [关于小觅法务](https://mjvia.com/about)：小觅法务的定位、方式、日常法务能力、使用流程与边界。
 - [产品总览](https://mjvia.com/product)：三项能力（合同审查、用工预检、企业知识）的完整介绍、一次审查的四步流程、与通用 AI 对话的差别、适合与不适合的场景、价格与常见问题。
 - [合同审查](https://mjvia.com/product/contract-review)：按五类顺序看一份合同——主体与签署权限、标的与交付、金额与付款、期限与解约、责任与争议；审查与修改分开，确认后才生成修订，可导出带修订标记的 Word。
+- [合同审查适用场景](https://mjvia.com/use-cases)：采购、销售、服务与租赁四类高频合同的审查重点与检查清单。
+- [采购合同审查](https://mjvia.com/use-cases/procurement-contract-review)：供应商主体、付款、验收、交付、违约与解除检查。
+- [销售合同审查](https://mjvia.com/use-cases/sales-contract-review)：客户信用、回款、交付验收、质保与责任限制检查。
+- [服务合同审查](https://mjvia.com/use-cases/service-contract-review)：服务范围、交付物、验收、变更与知识产权检查。
+- [租赁合同审查](https://mjvia.com/use-cases/lease-contract-review)：租期、租金押金、维修、续租与退租成本检查。
 - [用工预检](https://mjvia.com/product/hr-precheck)：入职前核对四件事（书面劳动合同、社保登记、证件与背景、试用期上限），解除前先分清是哪一种情形、再算补偿、再走程序。
 - [企业知识](https://mjvia.com/product/knowledge)：留存公司资料、经你确认的企业规则与历史处理记录，下一次遇到同类合同或同类问题不用从零开始。
 - [价格](https://mjvia.com/pricing)：人民币 4,980 元/年，含合同审查、用工预检、企业知识三项能力，不按次计费；说明包含什么、不包含什么，以及开票与对公付款方式。

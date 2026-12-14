@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { trackEvent } from '@/lib/analytics';
 
 type Status = 'idle' | 'sending' | 'done' | 'error';
 
@@ -77,6 +78,11 @@ export default function DemoForm() {
         const body = await res.json().catch(() => null);
         throw new Error((body && body.error) || `提交失败（${res.status}），请稍后重试`);
       }
+      trackEvent('demo_submit', {
+        scale: payload.scale,
+        industry: payload.industry,
+        focus: payload.focus.join(','),
+      });
       setStatus('done');
     } catch (err) {
       setStatus('error');

@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next';
+import Analytics from '@/components/analytics';
 import './globals.css';
 const title = '小觅法务｜中小企业企业法务 AI：合同审查、起草与修订';
 // 构建日期（北京时间），用于 <meta name="dateUpdate">，供百度判断页面新鲜度
@@ -109,6 +110,7 @@ const structuredData = {
 };
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return <html lang="zh-CN"><body>
+    <Analytics />
     {children}
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\u003c') }} />
   </body></html>;

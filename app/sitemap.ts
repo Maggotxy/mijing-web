@@ -51,6 +51,36 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: 'https://mjvia.com/use-cases',
+      lastModified: publishedDec14,
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://mjvia.com/use-cases/procurement-contract-review',
+      lastModified: publishedDec14,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://mjvia.com/use-cases/sales-contract-review',
+      lastModified: publishedDec14,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://mjvia.com/use-cases/service-contract-review',
+      lastModified: publishedDec14,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://mjvia.com/use-cases/lease-contract-review',
+      lastModified: publishedDec14,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
       url: 'https://mjvia.com/guide',
       lastModified: publishedDec14,
       changeFrequency: 'weekly',

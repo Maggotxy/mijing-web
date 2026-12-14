@@ -6,6 +6,7 @@ const DEFAULT_NAV = (
     <a href="/product">产品</a>
     <a href="/pricing">价格</a>
     <a href="/guide">指南</a>
+    <a href="/use-cases">适用场景</a>
     <a href="/demo">预约演示</a>
     <a href="/contact">联系</a>
   </>
@@ -55,6 +56,7 @@ export default function SiteFooter({ nav }: { nav?: ReactNode }) {
           <a href="/privacy">隐私政策</a>
           <a href="/terms">服务条款</a>
           <a href="/guide/sme-contract-review">中小企业合同审查指南</a>
+          <a href="/use-cases">合同审查适用场景</a>
           <a href="/guide/contract-key-clauses">合同审查重点条款</a>
           <a href="/monthly/2026-11">小觅月报</a>
           <a href="/survey/contract-management-2026">合同管理调研</a>

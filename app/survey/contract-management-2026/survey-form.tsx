@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { trackEvent } from '@/lib/analytics';
 
 type Status = 'idle' | 'sending' | 'done' | 'error';
 
@@ -138,6 +139,7 @@ export default function SurveyForm() {
         const body = await res.json().catch(() => null);
         throw new Error((body && body.error) || `提交失败（${res.status}），请稍后重试`);
       }
+      trackEvent('survey_submit', { survey: 'contract-management-2026' });
       setStatus('done');
     } catch (err) {
       setStatus('error');

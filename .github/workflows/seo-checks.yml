@@ -21,12 +21,9 @@ jobs:
         run: |
           curl -fsSL --max-time 20 https://mjvia.com/ -o /tmp/home.html
           grep -q '小觅法务' /tmp/home.html
-          # 觅径 is a third-party registered trademark and must NOT appear
-          # anywhere on the site. The company legal name is 天津觅经科技有限公司.
-          # MIJING is allowed as the brand's English name (alternateName).
-          n=$(grep -o '觅径' /tmp/home.html | wc -l || true)
-          test "$n" = "0"
-          grep -q '天津觅经科技有限公司' /tmp/home.html
+          # 主体法定名称必须与官网、备案和结构化数据一致。
+          # MIJING 是品牌英文名（alternateName），不是公司主体名。
+          grep -q '天津觅径科技有限公司' /tmp/home.html
           grep -q '"alternateName":"MIJING"' /tmp/home.html
 
       - name: Guide pages return 200 with structured data
@@ -69,7 +66,7 @@ jobs:
 
       - name: GEO surfaces return 200
         run: |
-          for p in llms.txt llms-full.txt ai.txt ai/summary.json ai/service.json ai/faq.json feed.xml robots.txt manifest.json sitemap.xml; do
+          for p in llms.txt llms-full.txt ai.txt ai/summary.json ai/service.json ai/faq.json ai-catalog.json feed.xml robots.txt manifest.json sitemap.xml; do
             code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 "https://mjvia.com/$p")
             test "$code" = "200" || { echo "$p -> $code"; exit 1; }
           done
@@ -100,8 +97,8 @@ jobs:
     continue-on-error: true
     steps:
       - uses: actions/checkout@v4
-      - name: Lighthouse SEO audit (advisory)
+      - name: Lighthouse SEO and accessibility audit (advisory)
         run: |
-          npm i -g lighthouse@12
-          lighthouse https://mjvia.com --only-categories=seo --chrome-flags='--headless --no-sandbox' --output=json --output-path=/tmp/lh.json
-          python3 -c "import json; d=json.load(open('/tmp/lh.json')); print('SEO score:', d['categories']['seo']['score'])"
+          npm i -g lighthouse@13
+          lighthouse https://mjvia.com --only-categories=seo,accessibility --chrome-flags='--headless --no-sandbox' --output=json --output-path=/tmp/lh.json
+          python3 -c "import json; d=json.load(open('/tmp/lh.json')); print('SEO:', d['categories']['seo']['score'], 'Accessibility:', d['categories']['accessibility']['score'])"

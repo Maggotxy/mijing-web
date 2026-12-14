@@ -197,6 +197,19 @@ export default function ContractReview() {
 
       <section>
         <div className="section-head">
+          <h2>按业务场景选择审查清单</h2>
+          <p>不同合同的风险点不一样，先选你正在处理的场景。</p>
+        </div>
+        <ul>
+          <li><a href="/use-cases/procurement-contract-review">采购合同：付款、验收、交付与违约</a></li>
+          <li><a href="/use-cases/sales-contract-review">销售合同：回款、交付验收与责任限制</a></li>
+          <li><a href="/use-cases/service-contract-review">服务合同：范围、验收、变更与知识产权</a></li>
+          <li><a href="/use-cases/lease-contract-review">租赁合同：租期、维修、续租与退租成本</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <div className="section-head">
           <h2>相关的实操指南</h2>
         </div>
         <ul>

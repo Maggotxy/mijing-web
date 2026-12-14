@@ -21,6 +21,13 @@ npm install
 npm run build
 ```
 
+## SEO 运营
+
+- `npm run seo:submit`：读取线上 sitemap 并通过 IndexNow 提交；`npm run seo:submit -- --dry-run` 只打印 URL 数量。
+- `.github/workflows/seo-checks.yml`：每周检查 SEO/GEO 页面、结构化数据、跳转与链接，并运行 Lighthouse SEO/可访问性审计。
+- `.github/workflows/indexnow.yml`：每周自动提交 sitemap，也可手动触发。
+- 分析与转化事件配置见 [docs/analytics.md](docs/analytics.md)。
+
 部署配置见 `ops/`。
 
 ---
