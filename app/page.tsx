@@ -438,7 +438,7 @@ export default function Home() {
           <div className="hero-content">
             <h1><span className="hero-brand-line">小觅法务 · 企业法务 AI</span><span>纷繁之中，</span><span>自有明径。</span></h1>
             <div className="hero-bottom">
-              <p>面向中小企业的合同审查、起草、Word 修订、用工预检与履约提醒。结合原文和企业立场，确认后再修改，让每一步有据可查。</p>
+              <p>小觅法务，天津觅径科技有限公司自研的企业法务智能操作系统。面向中小企业的合同审查、起草、Word 修订、用工预检与履约提醒，结合原文和企业立场，确认后再修改，让每一步有据可查。</p>
               <a href="#approach" className="pill light">
                 探索小觅法务{' '}
                 <span>

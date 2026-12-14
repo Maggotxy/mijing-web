@@ -107,3 +107,8 @@ sitemap.xml 实际由 jumphost39 的 Caddy 从 /srv/docker/nas-tunnel/seo/sitema
 - 修复章节编号对比度，图片与视频缓存延长至 30 天；本地 Lighthouse 性能 98、可访问性 100、最佳实践 100、SEO 100。
 - 发布前 craft 存在未提交改版 WIP，经用户确认先 stash 保存，仅构建本次 SEO 改动；发布后恢复 WIP，不覆盖在途改版。
 - 验证：craft 定向 oxlint 0 警告/0 错误、vinext 构建通过、`mjvia-web.service` active、nginx `-t`/reload 通过；公网 34 个 sitemap URL 与 48 个内链均 200，元数据/JSON-LD/canonical 审计 0 问题，场景页桌面与手机实看正常。
+
+## 2026-12-14｜首页品牌句恢复
+
+- 首屏说明恢复为“小觅法务，天津觅径科技有限公司自研的企业法务智能操作系统”，同时保留合同审查、起草、Word 修订、用工预检、履约提醒与“确认后再修改”的业务与 SEO 信息。
+- 本地构建通过，桌面与 390px 手机首屏实看正常；发布时继续保留 craft 既有改版 WIP。
