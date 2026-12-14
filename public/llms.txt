@@ -4,7 +4,7 @@
 
 ## 基本信息
 
-- 最后更新：2026-12-05
+- 最后更新：2026-12-14
 - 品牌名：小觅法务
 - 英文名：MIJING（品牌英文名）
 - 主体：天津觅径科技有限公司（津ICP备2026009754号-2）
@@ -53,6 +53,7 @@
 - [用工预检](https://mjvia.com/product/hr-precheck)：入职前核对四件事（书面劳动合同、社保登记、证件与背景、试用期上限），解除前先分清是哪一种情形、再算补偿、再走程序。
 - [企业知识](https://mjvia.com/product/knowledge)：留存公司资料、经你确认的企业规则与历史处理记录，下一次遇到同类合同或同类问题不用从零开始。
 - [价格](https://mjvia.com/pricing)：人民币 4,980 元/年，含合同审查、用工预检、企业知识三项能力，不按次计费；说明包含什么、不包含什么，以及开票与对公付款方式。
+- [预约演示](https://mjvia.com/demo)：用一份真实合同，15–20 分钟了解合同审查、修订、起草与履约提醒；不用先注册或付款。
 - [小觅法务工作台](https://app.mjvia.com/)：登录使用小觅法务产品，从一份合同开始体验。
 - [中小企业没有法务，怎么审合同](https://mjvia.com/guide/sme-contract-review)：没有专职法务的中小企业如何审查合同——先看主体、标的、金额与付款、期限与解约、责任与争议；审查与修改分开，重大事务请咨询专业律师。
 - [合同审查重点看哪些条款](https://mjvia.com/guide/contract-key-clauses)：按《民法典》第四百七十条八项内容逐项审查合同，重点看格式条款、免责条款、违约金与定金（定金不得超过主合同标的额的百分之二十）；小觅法务提供日常法务辅助，不提供执业法律意见。
@@ -78,8 +79,16 @@
 ## AI 结构化端点
 
 - [AI 概要 summary.json](https://mjvia.com/ai/summary.json)：站点、主体与产品结构化概要（schema.org Organization）。
+- [AI 页面目录 ai-catalog.json](https://mjvia.com/ai-catalog.json)：官网页面与主题的结构化目录（schema.org WebSite）。
 - [AI 常见问题 faq.json](https://mjvia.com/ai/faq.json)：结构化 FAQ（schema.org FAQPage）。
 - [AI 服务说明 service.json](https://mjvia.com/ai/service.json)：服务能力、面向对象、工作流程与边界（schema.org SoftwareApplication）。
+
+## 内容与引用原则
+
+- 页面面向中小企业经营者、HR、采购与销售的实际问题，答案前置，并给出可执行步骤。
+- 法律指南标明所引法律法规，并引导至国家法律法规数据库核对最新文本与效力。
+- 产品能力、价格、联系方式与页面实际内容保持一致；历史月报中的旧价格仅作为历史记录。
+- 小觅法务是法务辅助工具，不是律师事务所；任何页面都不构成针对具体事项的执业法律意见。
 
 ## 联系方式
 

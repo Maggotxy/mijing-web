@@ -1,6 +1,6 @@
-import SiteFooter from '@/components/site-footer';
 'use client';
 
+import SiteFooter from '@/components/site-footer';
 import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import { faqs } from './faq';
@@ -436,9 +436,9 @@ export default function Home() {
           </div>
           <div className="hero-shade" />
           <div className="hero-content">
-            <h1><span className="hero-brand-line">小觅法务</span><span>纷繁之中，</span><span>自有明径。</span></h1>
+            <h1><span className="hero-brand-line">小觅法务 · 企业法务 AI</span><span>纷繁之中，</span><span>自有明径。</span></h1>
             <div className="hero-bottom">
-              <p>小觅法务，天津觅径科技有限公司自研企业法律智能体。</p>
+              <p>面向中小企业的合同审查、起草、Word 修订、用工预检与履约提醒。结合原文和企业立场，确认后再修改，让每一步有据可查。</p>
               <a href="#approach" className="pill light">
                 探索小觅法务{' '}
                 <span>

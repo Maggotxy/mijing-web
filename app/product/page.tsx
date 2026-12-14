@@ -51,6 +51,19 @@ const structuredData = {
   '@context': 'https://schema.org',
   '@graph': [
     {
+      '@type': 'WebPage',
+      '@id': 'https://mjvia.com/product#webpage',
+      url: 'https://mjvia.com/product',
+      name: title,
+      description,
+      inLanguage: 'zh-CN',
+      datePublished: '2026-10-28',
+      dateModified: '2026-12-14',
+      isPartOf: { '@id': 'https://mjvia.com/#website' },
+      about: { '@id': 'https://mjvia.com/#software' },
+      primaryImageOfPage: 'https://mjvia.com/images/og-image.png',
+    },
+    {
       '@type': 'Product',
       '@id': 'https://mjvia.com/product#product',
       name: '小觅法务',

@@ -1,6 +1,7 @@
 import SiteFooter from '@/components/site-footer';
 import type { Metadata } from 'next';
 import GuideHeader from '@/components/guide-header';
+import LegalSources from '@/components/legal-sources';
 
 export const metadata: Metadata = {
   title: '劳动合同到期不续签，补偿怎么算？ | 小觅法务',
@@ -35,7 +36,7 @@ const structuredData = {
       author: { '@type': 'Organization', name: '小觅法务', url: 'https://mjvia.com/' },
       publisher: { '@type': 'Organization', name: '小觅法务', url: 'https://mjvia.com/' },
       datePublished: '2026-11-24',
-      dateModified: '2026-11-24',
+      dateModified: '2026-12-14',
       mainEntityOfPage: 'https://mjvia.com/guide/contract-expiry-renewal',
       image: 'https://mjvia.com/images/og-image.png',
     },
@@ -110,6 +111,8 @@ export default function GuideContractExpiryRenewal() {
 
       <h2>小觅法务能帮什么</h2>
       <p>小觅法务是面向企业日常法务的 AI 助手，覆盖合同审查、用工预检与企业知识管理：审合同、查入职文件、预检解除与离职风险、算清到期续订的补偿、梳理劳动争议的事实与时间线。把到期日、续订条件和工作年限先理清楚，再按上面的步骤走。</p>
+
+      <LegalSources laws={['《中华人民共和国劳动合同法》']} />
 
       <h2>常见问题</h2>
       <div className="faq-list">

@@ -53,8 +53,12 @@ const structuredData = {
       name: title,
       description,
       inLanguage: 'zh-CN',
+      datePublished: '2026-10-28',
+      dateModified: '2026-12-14',
       isPartOf: { '@id': 'https://mjvia.com/#website' },
       about: { '@id': 'https://mjvia.com/product#product' },
+      mainEntityOfPage: 'https://mjvia.com/product/hr-precheck',
+      primaryImageOfPage: 'https://mjvia.com/images/og-image.png',
     },
     {
       '@type': 'FAQPage',

@@ -1,6 +1,7 @@
 import SiteFooter from '@/components/site-footer';
 import type { Metadata } from 'next';
 import GuideHeader from '@/components/guide-header';
+import LegalSources from '@/components/legal-sources';
 
 export const metadata: Metadata = {
   title: '合同审查重点看哪些条款 | 小觅法务',
@@ -35,7 +36,7 @@ const structuredData = {
       author: { '@type': 'Organization', name: '小觅法务', url: 'https://mjvia.com/' },
       publisher: { '@type': 'Organization', name: '小觅法务', url: 'https://mjvia.com/' },
       datePublished: '2026-10-31',
-      dateModified: '2026-10-31',
+      dateModified: '2026-12-14',
       mainEntityOfPage: 'https://mjvia.com/guide/contract-key-clauses',
       image: 'https://mjvia.com/images/og-image.png',
     },
@@ -112,6 +113,8 @@ export default function GuideContractKeyClauses() {
 
       <h2>引用来源</h2>
       <p>《中华人民共和国民法典》第三编 合同（2020 年 5 月 28 日第十三届全国人民代表大会第三次会议通过，自 2021 年 1 月 1 日起施行）：第四百六十五条、第四百七十条、第四百九十六条、第四百九十七条、第四百九十八条、第五百零六条、第五百零七条、第五百一十条、第五百一十一条、第五百六十二条、第五百六十三条、第五百六十六条、第五百七十七条、第五百八十四条、第五百八十五条、第五百八十六条、第五百八十七条、第五百八十八条。</p>
+
+      <LegalSources laws={['《中华人民共和国民法典》']} />
 
       <h2>常见问题</h2>
       <div className="faq-list">

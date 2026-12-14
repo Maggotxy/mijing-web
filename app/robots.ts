@@ -28,6 +28,7 @@ const aiAgents = [
   'Claude-Web',
   'Claude-SearchBot',
   'Claude-User',
+  'Claude-Agent',
   'anthropic-ai',
   'PerplexityBot',
   'Perplexity-User',

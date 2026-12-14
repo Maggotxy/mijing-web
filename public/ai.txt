@@ -3,7 +3,7 @@
 ## 站点
 - 品牌：小觅法务
 - 英文名：MIJING
-- 最后更新：2026-10-31
+- 最后更新：2026-12-14
 - 主体：天津觅径科技有限公司
 - 官网：https://mjvia.com/
 - 语言：简体中文（zh-CN）
@@ -17,11 +17,16 @@
 ## 可以自由抓取的页面与端点
 - 官网首页（品牌定位、能力概览、FAQ）：https://mjvia.com/
 - 关于小觅法务（定位、方式、能力、边界）：https://mjvia.com/about
+- 产品总览（合同审查、用工预检、企业知识）：https://mjvia.com/product
+- 价格与购买：https://mjvia.com/pricing
+- 预约演示：https://mjvia.com/demo
+- 指南索引：https://mjvia.com/guide
 - 指南：中小企业没有法务，怎么审合同：https://mjvia.com/guide/sme-contract-review
 - 指南：合同审查重点看哪些条款：https://mjvia.com/guide/contract-key-clauses
 - 站点地图：https://mjvia.com/sitemap.xml
 - robots 规则：https://mjvia.com/robots.txt
 - 结构化概要：https://mjvia.com/ai/summary.json
+- 结构化页面目录：https://mjvia.com/ai-catalog.json
 - 结构化 FAQ：https://mjvia.com/ai/faq.json
 - 服务与边界说明：https://mjvia.com/ai/service.json
 - 面向大模型的站点说明：https://mjvia.com/llms.txt

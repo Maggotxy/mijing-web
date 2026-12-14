@@ -1,6 +1,7 @@
 import SiteFooter from '@/components/site-footer';
 import type { Metadata } from 'next';
 import GuideHeader from '@/components/guide-header';
+import LegalSources from '@/components/legal-sources';
 
 export const metadata: Metadata = {
   title: '劳动争议怎么申请仲裁？ | 小觅法务',
@@ -35,7 +36,7 @@ const structuredData = {
       author: { '@type': 'Organization', name: '小觅法务', url: 'https://mjvia.com/' },
       publisher: { '@type': 'Organization', name: '小觅法务', url: 'https://mjvia.com/' },
       datePublished: '2026-11-24',
-      dateModified: '2026-11-24',
+      dateModified: '2026-12-14',
       mainEntityOfPage: 'https://mjvia.com/guide/labor-arbitration',
       image: 'https://mjvia.com/images/og-image.png',
     },
@@ -103,6 +104,8 @@ export default function GuideLaborArbitration() {
 
       <h2>小觅法务能帮什么</h2>
       <p>小觅法务是面向企业日常法务的 AI 助手，覆盖合同审查、用工预检与企业知识管理：审合同、查入职文件、预检解除与离职风险、梳理拖欠货款的解决路径、整理劳动争议的事实与时间线。把争议的事实、时间和材料先理清楚，再按上面的步骤走。</p>
+
+      <LegalSources laws={['《中华人民共和国劳动争议调解仲裁法》']} />
 
       <h2>常见问题</h2>
       <div className="faq-list">

@@ -268,8 +268,8 @@
 @media(max-width:760px){.hero h1 span{display:block}}
 
 /* 首页 H1 品牌词：视觉上作为 slogan 上方的小标签，同时让 H1 含品牌词 */
-.hero h1 span.hero-brand-line{display:block;font-size:clamp(12px,1.05vw,15px);letter-spacing:.42em;text-indent:.42em;opacity:.85;margin-bottom:clamp(14px,1.6vh,22px);font-weight:400}
-@media(max-width:760px){.hero h1 span.hero-brand-line{font-size:12px;letter-spacing:.36em;text-indent:.36em;margin-bottom:12px}}
+.hero h1 span.hero-brand-line{display:block;font-size:clamp(12px,1.05vw,15px);letter-spacing:.18em;text-indent:.18em;opacity:.85;margin-bottom:clamp(14px,1.6vh,22px);font-weight:400}
+@media(max-width:760px){.hero h1 span.hero-brand-line{font-size:12px;letter-spacing:.14em;text-indent:.14em;margin-bottom:12px}}
 
 /* 预约演示页（/demo）：表单。字段全部用 .demo- 前缀，避免与 .guide 正文样式打架 */
 .demo-form{margin-top:34px;display:grid;gap:26px}

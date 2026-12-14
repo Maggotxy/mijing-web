@@ -1,6 +1,7 @@
 import SiteFooter from '@/components/site-footer';
 import type { Metadata } from 'next';
 import GuideHeader from '@/components/guide-header';
+import LegalSources from '@/components/legal-sources';
 
 export const metadata: Metadata = {
   title: '对方拖欠货款怎么办 | 小觅法务',
@@ -35,7 +36,7 @@ const structuredData = {
       author: { '@type': 'Organization', name: '小觅法务', url: 'https://mjvia.com/' },
       publisher: { '@type': 'Organization', name: '小觅法务', url: 'https://mjvia.com/' },
       datePublished: '2026-10-31',
-      dateModified: '2026-10-31',
+      dateModified: '2026-12-14',
       mainEntityOfPage: 'https://mjvia.com/guide/overdue-payment-recovery',
       image: 'https://mjvia.com/images/og-image.png',
     },
@@ -93,6 +94,8 @@ export default function GuideOverduePaymentRecovery() {
 
       <h2>小觅法务能帮什么，不能帮什么</h2>
       <p>小觅法务是面向企业日常法务的 AI 助手，覆盖合同审查、用工预检与企业知识管理：合同审查与回款辅助、入职文件检查、离职与解除风险预检。小觅法务提供日常法务辅助，不是律师事务所，不提供执业法律意见；重大、复杂法律事务，请咨询专业律师。</p>
+
+      <LegalSources laws={['《中华人民共和国民法典》', '《中华人民共和国民事诉讼法》']} />
 
       <h2>常见问题</h2>
       <div className="faq-list">

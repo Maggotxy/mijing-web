@@ -1,6 +1,7 @@
 import SiteFooter from '@/components/site-footer';
 import type { Metadata } from 'next';
 import GuideHeader from '@/components/guide-header';
+import LegalSources from '@/components/legal-sources';
 
 export const metadata: Metadata = {
   title: '合同里的违约金怎么写才有效？ | 小觅法务',
@@ -35,7 +36,7 @@ const structuredData = {
       author: { '@type': 'Organization', name: '小觅法务', url: 'https://mjvia.com/' },
       publisher: { '@type': 'Organization', name: '小觅法务', url: 'https://mjvia.com/' },
       datePublished: '2026-12-02',
-      dateModified: '2026-12-02',
+      dateModified: '2026-12-14',
       mainEntityOfPage: 'https://mjvia.com/guide/liquidated-damages',
       image: 'https://mjvia.com/images/og-image.png',
     },
@@ -110,6 +111,8 @@ export default function GuideLiquidatedDamages() {
 
       <h2>小觅法务能帮什么</h2>
       <p>小觅法务是面向企业日常法务的 AI 助手，覆盖合同审查、用工预检与企业知识管理：审合同时核对违约金条款的触发情形、数额与计算方法是否写全，分清违约金与定金的取舍，预检劳动合同里的违约金约定是否只在服务期、竞业限制两种情形内。把合同里的违约情形、价款与履行节点先理清楚，再按上面的清单走。</p>
+
+      <LegalSources laws={['《中华人民共和国民法典》']} />
 
       <h2>常见问题</h2>
       <div className="faq-list">

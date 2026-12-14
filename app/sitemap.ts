@@ -1,20 +1,16 @@
 import type { MetadataRoute } from 'next';
 
 const published = new Date('2026-10-31T00:00:00+08:00');
-const publishedNov2 = new Date('2026-11-02T00:00:00+08:00');
-const publishedNov24 = new Date('2026-11-24T00:00:00+08:00');
-const publishedDec1 = new Date('2026-12-01T00:00:00+08:00');
-const publishedDec2 = new Date('2026-12-02T00:00:00+08:00');
-const publishedDec5 = new Date('2026-12-05T00:00:00+08:00');
 const publishedDec6 = new Date('2026-12-06T00:00:00+08:00');
 const publishedDec10 = new Date('2026-12-10T00:00:00+08:00');
 const publishedDec13 = new Date('2026-12-13T00:00:00+08:00');
+const publishedDec14 = new Date('2026-12-14T00:00:00+08:00');
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: 'https://mjvia.com',
-      lastModified: publishedDec10,
+      lastModified: publishedDec14,
       changeFrequency: 'weekly',
       priority: 1,
     },
@@ -26,7 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: 'https://mjvia.com/product',
-      lastModified: publishedDec10,
+      lastModified: publishedDec14,
       changeFrequency: 'weekly',
       priority: 0.9,
     },
@@ -38,91 +34,91 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: 'https://mjvia.com/product/contract-review',
-      lastModified: publishedDec10,
+      lastModified: publishedDec14,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: 'https://mjvia.com/product/hr-precheck',
-      lastModified: publishedDec10,
+      lastModified: publishedDec14,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: 'https://mjvia.com/product/knowledge',
-      lastModified: publishedDec10,
+      lastModified: publishedDec14,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: 'https://mjvia.com/guide',
-      lastModified: publishedDec2,
+      lastModified: publishedDec14,
       changeFrequency: 'weekly',
       priority: 0.8,
     },
     {
       url: 'https://mjvia.com/guide/sme-contract-review',
-      lastModified: published,
+      lastModified: publishedDec14,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: 'https://mjvia.com/guide/contract-key-clauses',
-      lastModified: published,
+      lastModified: publishedDec14,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: 'https://mjvia.com/guide/onboarding-document-checklist',
-      lastModified: published,
+      lastModified: publishedDec14,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: 'https://mjvia.com/guide/termination-risk-check',
-      lastModified: published,
+      lastModified: publishedDec14,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: 'https://mjvia.com/guide/overdue-payment-recovery',
-      lastModified: published,
+      lastModified: publishedDec14,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: 'https://mjvia.com/guide/deposit-max-amount',
-      lastModified: publishedNov2,
+      lastModified: publishedDec14,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: 'https://mjvia.com/guide/severance-pay-calculation',
-      lastModified: publishedNov2,
+      lastModified: publishedDec14,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: 'https://mjvia.com/guide/labor-arbitration',
-      lastModified: publishedNov24,
+      lastModified: publishedDec14,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: 'https://mjvia.com/guide/contract-expiry-renewal',
-      lastModified: publishedNov24,
+      lastModified: publishedDec14,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: 'https://mjvia.com/guide/probation-period',
-      lastModified: publishedNov24,
+      lastModified: publishedDec14,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: 'https://mjvia.com/guide/liquidated-damages',
-      lastModified: publishedDec2,
+      lastModified: publishedDec14,
       changeFrequency: 'monthly',
       priority: 0.8,
     },

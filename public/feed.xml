@@ -6,7 +6,7 @@
     <description>小觅法务是企业法务 AI 平台，专注合同、用工与企业知识，为没有专职法务的企业提供随时可用的日常法务支持。</description>
     <language>zh-CN</language>
     <copyright>天津觅径科技有限公司 · 津ICP备2026009754号-2</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 20:00:20 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0800</lastBuildDate>
     <atom:link href="https://mjvia.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>小觅法务 · 企业法务 AI</title>
@@ -140,6 +140,13 @@
       <guid isPermaLink="true">https://mjvia.com/guide/liquidated-damages</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
       <description>违约金要写清触发情形、责任形式和计算方法：可以约定固定数额，也可以约定损失赔偿额的计算方法。数额没有固定法定上限，以实际损失为参照。</description>
+    </item>
+    <item>
+      <title>预约小觅法务在线演示</title>
+      <link>https://mjvia.com/demo</link>
+      <guid isPermaLink="true">https://mjvia.com/demo</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
+      <description>用你手上的一份真实合同，15–20 分钟看完合同审查、修订、起草与履约提醒。不用注册、不用先付款，工作日提交一般当天回复。</description>
     </item>
   </channel>
 </rss>
