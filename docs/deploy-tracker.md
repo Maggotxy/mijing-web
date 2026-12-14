@@ -91,9 +91,9 @@ sitemap.xml 实际由 jumphost39 的 Caddy 从 /srv/docker/nas-tunnel/seo/sitema
 
 ## 2026-12-14｜官网 SEO/GEO 技术治理与内容可信度优化
 
-- 在 craft 既有 main 工作区原位修改，未提交、未推送、未新建分支或备份。本地同步镜像为 `D:/Development/mijing-web`。
+- 在 craft 既有 main 工作区原位修改，已提交 `4e91a2e` 并推送 GitHub main；本地镜像同步到同一提交，未新建分支或备份。
 - 删除会遮蔽应用路由的 `public/sitemap.xml`，sitemap 统一由 `app/sitemap.ts` 生成；craft Nginx 的 robots/sitemap 改为回源应用，AI/RSS/PWA 文件直接读同一份 `dist/client`，消除 `/var/www/seo` 静态副本漂移。边缘 Caddy 的 robots/sitemap/ai-catalog 也统一回源 craft，拼音域继续 301 到主域；配置片段记录在 `ops/caddy-mjvia-seo.conf`。
 - 首页标题、描述与 H1 补齐“中小企业企业法务 AI”和合同审查、起草、Word 修订、用工预检、履约提醒等真实能力；强化 WebSite、Organization、WebPage、SoftwareApplication 的结构化关系、价格与受众信息。产品页和指南页补齐日期、页面实体与主实体关系。
 - 11 篇法律指南新增“法规来源与核对”，统一链接国家法律法规数据库并标注 2026-12-14 核对日期；保留原有 publication date，不把历史月报旧价格当作当前价格。
 - 新增入库的 `public/ai/summary.json`、`faq.json`、`service.json` 与 `ai-catalog.json`，同步 llms.txt、llms-full.txt、ai.txt、RSS 与 manifest；robots 显式放行 Claude-Agent 等搜索/助手爬虫。
-- 验证：craft 定向 oxlint 0 警告/0 错误，vinext 构建通过，`mjvia-web.service` active；nginx `-t` 通过并 reload，Caddy `validate`/`reload` 通过。公网 29 个 sitemap URL 均 200，标题/描述/H1/canonical/JSON-LD 审计 0 问题，11 篇指南均含官方来源链接；robots/sitemap/ai-catalog 返回 200 且缓存头单一，www 与拼音域跳转正确。桌面、390px 手机首页及法律指南整页实看正常。
+- 验证：craft 定向 oxlint 0 警告/0 错误，vinext 构建通过，`mjvia-web.service` active；nginx `-t` 通过并 reload，Caddy `validate`/`reload` 通过。公网 29 个 sitemap URL 均 200，标题/描述/H1/canonical/JSON-LD 审计 0 问题，11 篇指南均含官方来源链接；robots/sitemap/ai-catalog 返回 200 且缓存头单一，www 与拼音域跳转正确。桌面、390px 手机首页及法律指南整页实看正常。29 个 URL 已通过 IndexNow 提交（HTTP 200）。
