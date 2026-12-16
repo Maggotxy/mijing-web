@@ -43,7 +43,7 @@ npx skills add coreyhaines31/marketingskills@conversion-tracking -g -y
 
 - **Lighthouse**：性能、可访问性、最佳实践与 SEO 基线。
 - **Lychee**：sitemap 与内外链检查。
-- **IndexNow**：URL 变更提交；仓库提供 `npm run seo:submit` 和每周自动任务。
+- **IndexNow**：URL 变更提交；仓库提供 `npm run seo:submit` 和每周自动任务，同时提交 IndexNow 官方聚合端与 Bing 直连端。
 - **Umami（可选接入）**：隐私优先的页面与转化统计；配置见 `docs/analytics.md`。
 
 ### 建议下一批

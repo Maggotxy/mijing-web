@@ -14,9 +14,11 @@
 - 用户要求先完成程序及生产部署，浏览器视觉和真实合同旅程留待部署完成后统一进行。本记录不宣称这两项已通过。
 
 ## 2026-10-27 手机正文与说明文字核验
+
 真实Chrome中等待响应式过渡结束后，正文颜色与背景正确；首个章节small继承桌面0.75透明度，已统一手机端为1并关闭手机章节过渡。app目录oxlint零错误、vinext构建通过；全仓oxlint另有19条既有未用UI库诊断，未当作通过。MiniMax-H3视频实际1344×768/readyState4，三个生产工作台链接正确。浏览器出现React418，根因尚未确认，未用suppressHydrationWarning屏蔽。
 
 ## 2026-10-27 官网页面与React渲染统一
+
 - 根因：craft nginx /etc/nginx/conf.d/mjvia-site.conf 在head后/main尾注入SEO与FAQ，RSC没有对应节点。
 - 已将FAQ、分享元信息和JSON-LD写入app/page.tsx、app/faq.ts、app/layout.tsx；分享图使用实际存在的H3 poster。
 - 移除两个sub_filter，保留3101、媒体Range及SEO静态路径；配置存ops/nginx-mjvia-site.conf。nginx -t后reload，mjvia-web.service重启active。
@@ -82,6 +84,7 @@ sitemap.xml 实际由 jumphost39 的 Caddy 从 /srv/docker/nas-tunnel/seo/sitema
 企业微信参数：CorpID ww82e1963ca612a7a9、AgentId 1000002、touser=@all。
 
 关键坑与解法：
+
 1. 自建应用发消息报 60020「not allow to access from your ip」。企业微信按来源 IP 校验，必须先在应用里配「企业可信IP」。
 2. craft 直连出口是办公宽带 221.198.238.204，会漂。改为经 39 出网：新建 mjvia-wecom-tunnel.service，`ssh -N -L 127.0.0.1:18443:qyapi.weixin.qq.com:443 bei@39.106.166.185`；collector 用 DEMO_WECOM_PROXY=127.0.0.1:18443 把 qyapi 请求走这条隧道，SNI/Host 仍为 qyapi.weixin.qq.com。企业微信看到的源 IP 变成固定值 39.106.166.185。
 3. 配可信IP 前需先完成域名归属认证：把 WW_verify_TZGZTUZf4dFqqwrh.txt（16 字节，无换行）放 /var/www/seo/，nginx 通用验证规则扩展为含 `WW_verify_[A-Za-z0-9]+\.txt`。
@@ -112,3 +115,11 @@ sitemap.xml 实际由 jumphost39 的 Caddy 从 /srv/docker/nas-tunnel/seo/sitema
 
 - 首屏说明恢复为“小觅法务，天津觅径科技有限公司自研的企业法务智能操作系统”，同时保留合同审查、起草、Word 修订、用工预检、履约提醒与“确认后再修改”的业务与 SEO 信息。
 - 本地构建通过，桌面与 390px 手机首屏实看正常；发布时继续保留 craft 既有改版 WIP。
+
+## 2026-12-16｜Bing 品牌词收录与实体一致性修复
+
+- 复现 Bing 国内版“小觅法务”结果：官网 `mjvia.com` 未展示，前列为 GitHub Pages、GitHub 仓库与“小米法务”相关结果；`site:mjvia.com` 无有效官网结果。Google 搜索已能正常展示官网。
+- IndexNow 官方聚合端与 Bing 直连端均已返回 200，但提交成功不等于收录；将每周提交脚本改为同时直连 Bing，降低只依赖聚合转发的风险。
+- 官方结构化数据补充 GitHub Pages 与产品文档仓库的 `sameAs`，加强“小觅法务—天津觅径科技有限公司—官网—产品文档”实体关系。
+- 产品文档仓库 `mjvia-product-docs` 修正品牌表述为“企业法务智能操作系统”，添加指向官网产品页的 canonical，并将 robots 调整为 `noindex,follow`，减少同名演示页与官网竞争。
+- 后续需在 Bing Webmaster Tools 人工提交 sitemap、检查 URL Inspection，并持续观察品牌词结果；收录与排名不由 IndexNow 提交结果保证。

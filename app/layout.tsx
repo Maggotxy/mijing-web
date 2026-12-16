@@ -51,7 +51,7 @@ const structuredData = {
       slogan: '纷繁之中，自有明径',
       knowsAbout: ['合同审查', '合同起草', '合同修订', '劳动合同', '用工合规', '履约提醒', '企业法务', '企业知识管理'],
       address: { '@type': 'PostalAddress', addressRegion: '天津市', addressCountry: 'CN' },
-      sameAs: ['https://github.com/Maggotxy/mijing-web', 'https://github.com/Maggotxy/mjvia-product-docs'],
+      sameAs: ['https://github.com/Maggotxy/mijing-web', 'https://github.com/Maggotxy/mjvia-product-docs', 'https://maggotxy.github.io/mjvia-product-docs/'],
       email: 'support@mjvia.com',
       contactPoint: {
         '@type': 'ContactPoint',

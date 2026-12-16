@@ -7,8 +7,13 @@ const keyFile = new URL(
 const key = readFileSync(keyFile, 'utf8').trim();
 const sitemapUrl =
   process.env.SEO_SITEMAP_URL || 'https://mjvia.com/sitemap.xml';
-const endpoint =
-  process.env.INDEXNOW_ENDPOINT || 'https://api.indexnow.org/indexnow';
+const endpoints = (
+  process.env.INDEXNOW_ENDPOINT ||
+  'https://api.indexnow.org/indexnow,https://www.bing.com/indexnow'
+)
+  .split(',')
+  .map((item) => item.trim())
+  .filter(Boolean);
 const dryRun = process.argv.includes('--dry-run');
 
 const response = await fetch(sitemapUrl, {
@@ -25,20 +30,24 @@ if (dryRun) {
   process.exit(0);
 }
 
-const submitted = await fetch(endpoint, {
-  method: 'POST',
-  headers: { 'Content-Type': 'application/json; charset=utf-8' },
-  body: JSON.stringify({
-    host: 'mjvia.com',
-    key,
-    keyLocation: `https://mjvia.com/${keyFile.pathname.split('/').pop()}`,
-    urlList: urls,
-  }),
-  signal: AbortSignal.timeout(60_000),
+const payload = JSON.stringify({
+  host: 'mjvia.com',
+  key,
+  keyLocation: `https://mjvia.com/${keyFile.pathname.split('/').pop()}`,
+  urlList: urls,
 });
-if (!submitted.ok) {
-  throw new Error(
-    `IndexNow submission failed: ${submitted.status} ${await submitted.text()}`,
-  );
+
+for (const endpoint of endpoints) {
+  const submitted = await fetch(endpoint, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json; charset=utf-8' },
+    body: payload,
+    signal: AbortSignal.timeout(60_000),
+  });
+  if (!submitted.ok) {
+    throw new Error(
+      `IndexNow submission failed for ${endpoint}: ${submitted.status} ${await submitted.text()}`,
+    );
+  }
+  console.log(`IndexNow submitted ${urls.length} URLs to ${endpoint}.`);
 }
-console.log(`IndexNow submitted ${urls.length} URLs.`);
