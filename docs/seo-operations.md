@@ -1,10 +1,10 @@
-# 官网 SEO/GEO 运营手册
+# 官网 SEO 运营手册
 
 ## 当前基线与原则
 
 - 技术基线：Lighthouse 本地性能 98、可访问性 100、最佳实践 100、SEO 100；线上会受网络与缓存状态影响。
 - 国内以百度为主，Google/Bing 用于补充收录与 AI 搜索信号；IndexNow 用于加速 Bing 等参与引擎发现 URL。
-- GEO 不是单独做一个 `llms.txt`，而是让页面可索引、可抓取、答案前置、来源可核对、事实一致。
+- 不发布 `llms.txt`、`ai.txt` 等非标准 AI 专用文件；依赖可索引页面、结构化数据、权威来源与事实一致性。
 - Google 已不再展示 FAQ rich result；FAQ 仍有内容与语义价值，但不作为富结果目标。
 - 不购买链接、不批量生成低价值页面、不虚构案例或评价、不频繁只改日期。
 
@@ -57,7 +57,7 @@ npx skills add coreyhaines31/marketingskills@conversion-tracking -g -y
 ### 暂不采用
 
 - OpenSpider、SEOpen 等新项目：stars 与维护历史不足，正式运营前继续观察。
-- 重量级全站 crawler：当前 34 个页面，Lychee 与脚本已足够。
+- 重量级全站 crawler：当前 31 个页面，Lychee 与脚本已足够。
 - 任何“AI 内容批量发布”工具：法律内容需要来源、审校与事实一致性。
 
 ## 30 / 60 / 90 天路线

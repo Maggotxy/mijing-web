@@ -130,3 +130,12 @@ sitemap.xml 实际由 jumphost39 的 Caddy 从 /srv/docker/nas-tunnel/seo/sitema
 - 修正 4 个过短标题、4 个过短描述，补充预约演示与适用场景页内容，消除当前审计中的短标题、短描述与低内容页面。
 - 全部 34 页标题与描述保持唯一；更新改动页面的 `dateModified`、可见更新日期与 sitemap `lastmod` 为 2026-12-16。
 - 本地构建通过，34 页元数据/JSON-LD/canonical 审计 0 问题；预约演示与场景页桌面、手机实看正常。
+
+## 2026-12-16｜官网公共内容清理
+
+- 删除公开的 `llms.txt`、`llms-full.txt`、`ai.txt`、`ai-catalog.json`、`ai/*.json` 与 RSS 等非用户 AI/实验入口；保留 robots、sitemap、manifest、搜索验证文件和 IndexNow key。
+- 删除 3 个内部月报页面及 public 下的月报、指南、调研 Markdown 副本；sitemap 从 34 条降至 31 条，页脚与 README 不再链接月报。
+- 删除 6 个未引用旧媒体（hero-v2、hero-v3、mijing-original 视频与海报），保留当前首页、分享图和图标资源。
+- 元数据移除无用 `keywords`、非标准 `dateUpdate` 和 RSS alternate；保留 title、description、canonical、robots、OpenGraph、Twitter 与必要结构化数据。
+- Nginx、Caddy 与 SEO CI 同步移除 AI/RSS 路由，并增加已下线入口 404 回归检查。
+- 本地构建通过；31 个 sitemap URL、46 个内链均 200，标题与描述均唯一，已删除入口全部 404，桌面与手机首页实看正常。

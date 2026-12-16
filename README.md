@@ -6,7 +6,6 @@
 
 - 官网：https://mjvia.com
 - 场景指南：https://mjvia.com/guide
-- 小觅月报：https://mjvia.com/monthly/2026-11
 - 合同管理调研：https://mjvia.com/survey/contract-management-2026
 
 ## 技术栈
@@ -24,7 +23,7 @@ npm run build
 ## SEO 运营
 
 - `npm run seo:submit`：读取线上 sitemap 并通过 IndexNow 提交；`npm run seo:submit -- --dry-run` 只打印 URL 数量。
-- `.github/workflows/seo-checks.yml`：每周检查 SEO/GEO 页面、结构化数据、跳转与链接，并运行 Lighthouse SEO/可访问性审计。
+- `.github/workflows/seo-checks.yml`：每周检查 SEO 页面、结构化数据、跳转与链接，并运行 Lighthouse SEO/可访问性审计。
 - `.github/workflows/indexnow.yml`：每周自动提交 sitemap，也可手动触发。
 - 分析与转化事件配置见 [docs/analytics.md](docs/analytics.md)。
 
@@ -36,13 +35,13 @@ npm run build
 
 小觅法务由**天津觅径科技有限公司**运营，官网 <https://mjvia.com>。
 
-| 渠道 | 地址 |
-| --- | --- |
-| 官网 | https://mjvia.com |
+| 渠道     | 地址                      |
+| -------- | ------------------------- |
+| 官网     | https://mjvia.com         |
 | 产品介绍 | https://mjvia.com/product |
-| 价格 | https://mjvia.com/pricing |
-| 场景指南 | https://mjvia.com/guide |
-| 工作台 | https://app.mjvia.com |
+| 价格     | https://mjvia.com/pricing |
+| 场景指南 | https://mjvia.com/guide   |
+| 工作台   | https://app.mjvia.com     |
 | 联系我们 | https://mjvia.com/contact |
 
 - 电话：166 0005 8831 / 186 2213 4666（工作日 9:00–18:00）

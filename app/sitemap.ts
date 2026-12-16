@@ -3,7 +3,6 @@ import type { MetadataRoute } from 'next';
 const published = new Date('2026-10-31T00:00:00+08:00');
 const publishedDec6 = new Date('2026-12-06T00:00:00+08:00');
 const publishedDec10 = new Date('2026-12-10T00:00:00+08:00');
-const publishedDec13 = new Date('2026-12-13T00:00:00+08:00');
 const publishedDec14 = new Date('2026-12-14T00:00:00+08:00');
 const publishedDec16 = new Date('2026-12-16T00:00:00+08:00');
 
@@ -192,24 +191,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     {
       url: 'https://mjvia.com/survey/contract-management-2026',
       lastModified: published,
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    },
-    {
-      url: 'https://mjvia.com/monthly/2026-10',
-      lastModified: published,
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    },
-    {
-      url: 'https://mjvia.com/monthly/2026-11',
-      lastModified: new Date('2026-11-01T00:00:00+08:00'),
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    },
-    {
-      url: 'https://mjvia.com/monthly/2026-12',
-      lastModified: publishedDec6,
       changeFrequency: 'monthly',
       priority: 0.7,
     },

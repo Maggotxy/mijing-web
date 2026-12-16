@@ -2,15 +2,13 @@ import type { Metadata, Viewport } from 'next';
 import Analytics from '@/components/analytics';
 import './globals.css';
 const title = '小觅法务｜中小企业企业法务 AI：合同审查、起草与修订';
-// 构建日期（北京时间），用于 <meta name="dateUpdate">，供百度判断页面新鲜度
-const buildDate = new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10);
 const description = '小觅法务面向中小企业日常经营，提供合同审查、起草、Word 修订、用工预检、履约提醒与企业法务咨询。结合合同原文和企业立场，确认后再修改，处理过程与来源可追溯。按年 4,980 元。';
 const publishedDate = '2026-10-28';
 const modifiedDate = '2026-12-14';
 export const metadata: Metadata = {
   metadataBase: new URL('https://mjvia.com'),
   title, description,
-  alternates: { canonical: '/', types: { 'application/rss+xml': '/feed.xml' } },
+  alternates: { canonical: '/' },
   robots: { index: true, follow: true },
   openGraph: {
     title, description, type: 'website', locale: 'zh_CN', siteName: '小觅法务', url: '/',
@@ -20,8 +18,6 @@ export const metadata: Metadata = {
   icons: { icon: '/favicon.svg', apple: '/images/apple-touch-icon.png' },
   manifest: '/manifest.json',
   authors: [{ name: '天津觅径科技有限公司' }],
-  keywords: ['企业法务 AI', '合同审查', '条款修改', '小觅法务'],
-  other: { dateUpdate: buildDate },
   // 百度搜索资源平台站点验证（裸域 mjvia.com），删除会导致验证失效
   verification: { other: { 'baidu-site-verification': 'codeva-BkoEdtZPLG' } },
 };

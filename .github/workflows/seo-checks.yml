@@ -1,11 +1,8 @@
 name: seo-checks
 
-# Deploy regression guard for mjvia.com SEO/GEO surfaces.
+# Deploy regression guard for mjvia.com SEO surfaces.
 # Runs on push to main and weekly. Cheap checks fail the run;
-# Lighthouse and the GEO Optimizer score are advisory only
-# (continue-on-error): the 0-100 GEO score is a self-built model whose
-# link to real citation rates is unverified (see 2026-10-31 category-best
-# research) - it is a regression guard, never an optimization target.
+# Lighthouse is advisory only.
 on:
   push:
     branches: [main]
@@ -64,11 +61,18 @@ jobs:
             esac
           done
 
-      - name: GEO surfaces return 200
+      - name: Required public surfaces return 200
         run: |
-          for p in llms.txt llms-full.txt ai.txt ai/summary.json ai/service.json ai/faq.json ai-catalog.json feed.xml robots.txt manifest.json sitemap.xml; do
+          for p in robots.txt manifest.json sitemap.xml; do
             code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 "https://mjvia.com/$p")
             test "$code" = "200" || { echo "$p -> $code"; exit 1; }
+          done
+
+      - name: Retired internal surfaces stay removed
+        run: |
+          for p in llms.txt llms-full.txt ai.txt ai-catalog.json ai/summary.json ai/faq.json ai/service.json feed.xml monthly/2026-10 monthly/2026-11 monthly/2026-12; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 "https://mjvia.com/$p")
+            test "$code" = "404" || { echo "$p -> $code"; exit 1; }
           done
 
   links:
@@ -79,18 +83,6 @@ jobs:
         with:
           args: --no-progress --verbose https://mjvia.com/sitemap.xml
           fail: true
-
-  geo:
-    runs-on: ubuntu-latest
-    continue-on-error: true
-    steps:
-      - uses: astral-sh/setup-uv@v3
-      - name: GEO Optimizer audit (advisory, threshold 70)
-        run: |
-          uvx --from geo-optimizer-skill geo audit --url https://mjvia.com --threshold 70
-      - name: llms.txt drift check (advisory)
-        run: |
-          uvx --from geo-optimizer-skill geo llms --check-drift --url https://mjvia.com || true
 
   lighthouse:
     runs-on: ubuntu-latest
