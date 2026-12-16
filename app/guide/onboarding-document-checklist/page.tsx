@@ -4,17 +4,17 @@ import GuideHeader from '@/components/guide-header';
 import LegalSources from '@/components/legal-sources';
 
 export const metadata: Metadata = {
-  title: '入职文件检查清单 | 小觅法务',
+  title: '入职文件检查清单｜劳动合同、社保、证件与试用期 | 小觅法务',
   description: '新员工入职，先查合同、社保、证件与试用期四件事。《劳动合同法》第十条规定，书面劳动合同应当自用工之日起一个月内订立；《社会保险法》第五十八条规定，社保登记应当自用工之日起三十日内办理。',
   alternates: { canonical: '/guide/onboarding-document-checklist' },
   openGraph: {
-    title: '入职文件检查清单 | 小觅法务',
+    title: '入职文件检查清单｜劳动合同、社保、证件与试用期 | 小觅法务',
     description: '新员工入职，先查合同、社保、证件与试用期四件事。《劳动合同法》第十条规定，书面劳动合同应当自用工之日起一个月内订立；《社会保险法》第五十八条规定，社保登记应当自用工之日起三十日内办理。',
     type: 'article',
     url: '/guide/onboarding-document-checklist',
     images: [{ url: '/images/og-image.png', width: 1200, height: 630, alt: '小觅法务 · 企业法务 AI' }],
   },
-  twitter: { card: 'summary_large_image', title: '入职文件检查清单 | 小觅法务', description: '新员工入职，先查合同、社保、证件与试用期四件事。按《劳动合同法》逐项对照，附可直接用的检查清单。', images: ['/images/og-image.png'] },
+  twitter: { card: 'summary_large_image', title: '入职文件检查清单｜劳动合同、社保、证件与试用期 | 小觅法务', description: '新员工入职，先查合同、社保、证件与试用期四件事。按《劳动合同法》逐项对照，附可直接用的检查清单。', images: ['/images/og-image.png'] },
 };
 
 const faqs = [
@@ -36,7 +36,7 @@ const structuredData = {
       author: { '@type': 'Organization', name: '小觅法务', url: 'https://mjvia.com/' },
       publisher: { '@type': 'Organization', name: '小觅法务', url: 'https://mjvia.com/' },
       datePublished: '2026-10-31',
-      dateModified: '2026-12-14',
+      dateModified: '2026-12-16',
       mainEntityOfPage: 'https://mjvia.com/guide/onboarding-document-checklist',
       image: 'https://mjvia.com/images/og-image.png',
     },
@@ -68,7 +68,7 @@ export default function GuideOnboardingDocumentChecklist() {
       <p className="eyebrow">小觅法务 · 指南</p>
       <h1>入职文件检查清单</h1>
       <p className="lede">新员工入职，先查四件事：书面合同签没签、社保登没登记、身份证件有没有被扣、试用期写得对不对。《劳动合同法》第十条规定，建立劳动关系应当订立书面劳动合同，未同时订立的，应当自用工之日起一个月内订立；《社会保险法》第五十八条规定，用人单位应当自用工之日起三十日内为职工办理社会保险登记。照着清单走一遍，常见的入职风险当天就能看清。</p>
-      <p className="guide-meta">发布于 2026-10-31 · 小觅法务</p>
+      <p className="guide-meta">发布于 2026-10-31 · 更新于 2026-12-16 · 小觅法务</p>
 
       <h2>入职第一天，先确认劳动关系从哪天算</h2>
       <p>劳动关系不是从签合同那天算，而是从实际用工那天算。《劳动合同法》第七条规定，用人单位自用工之日起即与劳动者建立劳动关系。用人单位应当建立职工名册备查。也就是说，员工第一天到岗上班，劳动关系就已经建立，合同是随后要补的书面凭证，不是劳动关系开始的前提。入职当天要留下的第一份记录，就是实际到岗日期：考勤、入职登记表、工作交接记录都可以作证。</p>

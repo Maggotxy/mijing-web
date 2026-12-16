@@ -123,3 +123,10 @@ sitemap.xml 实际由 jumphost39 的 Caddy 从 /srv/docker/nas-tunnel/seo/sitema
 - 官方结构化数据补充 GitHub Pages 与产品文档仓库的 `sameAs`，加强“小觅法务—天津觅径科技有限公司—官网—产品文档”实体关系。
 - 产品文档仓库 `mjvia-product-docs` 修正品牌表述为“企业法务智能操作系统”，添加指向官网产品页的 canonical，并将 robots 调整为 `noindex,follow`，减少同名演示页与官网竞争。
 - 后续需在 Bing Webmaster Tools 人工提交 sitemap、检查 URL Inspection，并持续观察品牌词结果；收录与排名不由 IndexNow 提交结果保证。
+
+## 2026-12-16｜Bing 页面质量建议修复
+
+- Bing Webmaster Tools 显示 sitemap 成功、29 个 URL 已发现，但最后抓取为 12 月 14 日，早于本轮新增 5 个场景页；当前 sitemap 已为 34 个 URL。
+- 修正 4 个过短标题、4 个过短描述，补充预约演示与适用场景页内容，消除当前审计中的短标题、短描述与低内容页面。
+- 全部 34 页标题与描述保持唯一；更新改动页面的 `dateModified`、可见更新日期与 sitemap `lastmod` 为 2026-12-16。
+- 本地构建通过，34 页元数据/JSON-LD/canonical 审计 0 问题；预约演示与场景页桌面、手机实看正常。

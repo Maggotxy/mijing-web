@@ -4,7 +4,7 @@ import GuideHeader from '@/components/guide-header';
 
 const title = '隐私政策｜信息收集、保存与你的权利 | 小觅法务';
 const description =
-  '小觅法务隐私政策：说明我们收集哪些信息、如何使用与保存、如何共享、你的权利与行使方式。运营主体为天津觅径科技有限公司。';
+  '小觅法务隐私政策：说明账号、合同、用工与预约信息的收集、使用、保存、共享方式，以及你查询、更正、删除和撤回同意的具体权利。运营主体为天津觅径科技有限公司。';
 
 export const metadata: Metadata = {
   title,
@@ -32,7 +32,7 @@ const structuredData = {
       inLanguage: 'zh-CN',
       isPartOf: { '@id': 'https://mjvia.com/#website' },
       publisher: { '@id': 'https://mjvia.com/#organization' },
-      dateModified: '2026-12-05',
+      dateModified: '2026-12-16',
     },
     {
       '@type': 'BreadcrumbList',
@@ -58,7 +58,7 @@ export default function Privacy() {
       <p className="lede">
         本政策说明小觅法务（以下称「我们」）在你使用本网站与产品时如何处理你的信息。小觅法务由天津觅径科技有限公司运营。
       </p>
-      <p className="guide-meta">更新于 2026-12-05 · 自更新之日起生效</p>
+      <p className="guide-meta">更新于 2026-12-16 · 自更新之日起生效</p>
 
       <h2>一、我们收集哪些信息</h2>
       <p>我们只收集提供服务所必需的信息，主要分为五类：</p>

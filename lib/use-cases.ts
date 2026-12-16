@@ -3,6 +3,7 @@ export type UseCase = {
   title: string;
   metaTitle: string;
   description: string;
+  updated?: string;
   eyebrow: string;
   lede: string;
   pains: { title: string; text: string }[];
@@ -243,7 +244,8 @@ export const contractUseCases: UseCase[] = [
     title: '租赁合同审查：先核对租期、维修和退租成本',
     metaTitle: '租赁合同审查清单｜租期、租金、维修与退租 | 小觅法务',
     description:
-      '面向中小企业办公、设备与场地租赁，审查主体、租赁物、租金押金、租期续租、维修责任、提前退租、转租和争议解决条款。',
+      '面向中小企业办公、设备与场地租赁，按主体、租赁物、租金押金、租期续租、维修责任、提前退租、转租和争议解决逐项审查，确认后再生成 Word 修订。',
+    updated: '2026-12-16',
     eyebrow: '适用场景 · 租赁合同',
     lede: '租赁合同的问题往往在退租时集中出现：押金不退、维修责任不清、提前解约代价过高、转租没有约定。小觅法务按原文核对租期、费用、维修和退出机制，帮助你在签约前看清成本。',
     pains: [

@@ -4,17 +4,17 @@ import GuideHeader from '@/components/guide-header';
 import LegalSources from '@/components/legal-sources';
 
 export const metadata: Metadata = {
-  title: '解除与离职风险预检 | 小觅法务',
+  title: '解除与离职风险预检｜情形、补偿与程序清单 | 小觅法务',
   description: '解除劳动合同，先分清是哪一种：协商一致、劳动者主动离职、过失性解除、非过失性解除、经济性裁员。《劳动合同法》第四十七条规定，经济补偿按工作年限每满一年支付一个月工资；违法解除的，赔偿金是经济补偿标准的二倍。',
   alternates: { canonical: '/guide/termination-risk-check' },
   openGraph: {
-    title: '解除与离职风险预检 | 小觅法务',
+    title: '解除与离职风险预检｜情形、补偿与程序清单 | 小觅法务',
     description: '解除劳动合同，先分清是哪一种：协商一致、劳动者主动离职、过失性解除、非过失性解除、经济性裁员。《劳动合同法》第四十七条规定，经济补偿按工作年限每满一年支付一个月工资；违法解除的，赔偿金是经济补偿标准的二倍。',
     type: 'article',
     url: '/guide/termination-risk-check',
     images: [{ url: '/images/og-image.png', width: 1200, height: 630, alt: '小觅法务 · 企业法务 AI' }],
   },
-  twitter: { card: 'summary_large_image', title: '解除与离职风险预检 | 小觅法务', description: '解除劳动合同先分清是哪一种，再算补偿、走程序。按《劳动合同法》逐项对照，附可直接用的检查清单。', images: ['/images/og-image.png'] },
+  twitter: { card: 'summary_large_image', title: '解除与离职风险预检｜情形、补偿与程序清单 | 小觅法务', description: '解除劳动合同先分清是哪一种，再算补偿、走程序。按《劳动合同法》逐项对照，附可直接用的检查清单。', images: ['/images/og-image.png'] },
 };
 
 const faqs = [
@@ -36,7 +36,7 @@ const structuredData = {
       author: { '@type': 'Organization', name: '小觅法务', url: 'https://mjvia.com/' },
       publisher: { '@type': 'Organization', name: '小觅法务', url: 'https://mjvia.com/' },
       datePublished: '2026-10-31',
-      dateModified: '2026-12-14',
+      dateModified: '2026-12-16',
       mainEntityOfPage: 'https://mjvia.com/guide/termination-risk-check',
       image: 'https://mjvia.com/images/og-image.png',
     },
@@ -68,7 +68,7 @@ export default function GuideTerminationRiskCheck() {
       <p className="eyebrow">小觅法务 · 指南</p>
       <h1>解除与离职风险预检</h1>
       <p className="lede">解除劳动合同，先分清是哪一种：协商一致、劳动者主动离职、用人单位过失性解除、非过失性解除、经济性裁员，补偿和程序各不相同。《劳动合同法》第四十七条规定，经济补偿按劳动者在本单位工作的年限，每满一年支付一个月工资的标准向劳动者支付；违法解除的，赔偿金是经济补偿标准的二倍（第八十七条）。动之前先按清单预检一遍，多数解除纠纷都能提前避开。</p>
-      <p className="guide-meta">发布于 2026-10-31 · 小觅法务</p>
+      <p className="guide-meta">发布于 2026-10-31 · 更新于 2026-12-16 · 小觅法务</p>
 
       <h2>先定性：五种解除，补偿和程序各不相同</h2>
       <p>协商一致可以解除（第三十六条），但由用人单位提出并协商一致解除的，应当支付经济补偿（第四十六条第二项）。劳动者提前三十日以书面形式通知用人单位，可以解除劳动合同；试用期内提前三日通知（第三十七条）。用人单位有过错时，劳动者也可以解除：未按照劳动合同约定提供劳动保护或者劳动条件、未及时足额支付劳动报酬、未依法为劳动者缴纳社会保险费、规章制度违反法律、法规的规定损害劳动者权益等情形（第三十八条），这种解除用人单位应当支付经济补偿（第四十六条第一项）。用人单位主动解除分两类：过失性解除（第三十九条），试用期间被证明不符合录用条件、严重违反用人单位的规章制度、严重失职营私舞弊、劳动者同时与其他用人单位建立劳动关系且对完成本单位工作造成严重影响、因欺诈致使劳动合同无效、被依法追究刑事责任，不支付经济补偿；非过失性解除（第四十条），医疗期满后不能从事原工作也不能从事另行安排的工作、不能胜任工作经过培训或者调整工作岗位仍不能胜任、订立时所依据的客观情况发生重大变化致使合同无法履行且协商不成，应当支付经济补偿，方式是提前三十日以书面形式通知劳动者本人或者额外支付劳动者一个月工资。</p>

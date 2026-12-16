@@ -4,17 +4,17 @@ import GuideHeader from '@/components/guide-header';
 import LegalSources from '@/components/legal-sources';
 
 export const metadata: Metadata = {
-  title: '对方拖欠货款怎么办 | 小觅法务',
+  title: '对方拖欠货款怎么办｜证据、催告、支付令与诉讼 | 小觅法务',
   description: '对方拖欠货款，先按三步走：固定证据、书面催告、再选支付令或诉讼。《民法典》第五百七十九条规定，一方未支付价款的，对方可以请求其支付；诉讼时效一般是三年（第一百八十八条）。',
   alternates: { canonical: '/guide/overdue-payment-recovery' },
   openGraph: {
-    title: '对方拖欠货款怎么办 | 小觅法务',
+    title: '对方拖欠货款怎么办｜证据、催告、支付令与诉讼 | 小觅法务',
     description: '对方拖欠货款，先按三步走：固定证据、书面催告、再选支付令或诉讼。《民法典》第五百七十九条规定，一方未支付价款的，对方可以请求其支付；诉讼时效一般是三年（第一百八十八条）。',
     type: 'article',
     url: '/guide/overdue-payment-recovery',
     images: [{ url: '/images/og-image.png', width: 1200, height: 630, alt: '小觅法务 · 企业法务 AI' }],
   },
-  twitter: { card: 'summary_large_image', title: '对方拖欠货款怎么办 | 小觅法务', description: '对方拖欠货款，先固定证据、书面催告，再选支付令或诉讼。按《民法典》《民事诉讼法》逐项对照，附可直接用的检查清单。', images: ['/images/og-image.png'] },
+  twitter: { card: 'summary_large_image', title: '对方拖欠货款怎么办｜证据、催告、支付令与诉讼 | 小觅法务', description: '对方拖欠货款，先固定证据、书面催告，再选支付令或诉讼。按《民法典》《民事诉讼法》逐项对照，附可直接用的检查清单。', images: ['/images/og-image.png'] },
 };
 
 const faqs = [
@@ -36,7 +36,7 @@ const structuredData = {
       author: { '@type': 'Organization', name: '小觅法务', url: 'https://mjvia.com/' },
       publisher: { '@type': 'Organization', name: '小觅法务', url: 'https://mjvia.com/' },
       datePublished: '2026-10-31',
-      dateModified: '2026-12-14',
+      dateModified: '2026-12-16',
       mainEntityOfPage: 'https://mjvia.com/guide/overdue-payment-recovery',
       image: 'https://mjvia.com/images/og-image.png',
     },
@@ -68,7 +68,7 @@ export default function GuideOverduePaymentRecovery() {
       <p className="eyebrow">小觅法务 · 指南</p>
       <h1>对方拖欠货款怎么办</h1>
       <p className="lede">对方拖欠货款，先按三步走：固定证据、书面催告、再选支付令或诉讼。《民法典》第五百七十九条规定，当事人一方未支付价款、报酬、租金、利息，或者不履行其他金钱债务的，对方可以请求其支付；第五百七十七条规定，不履行合同义务应当承担继续履行、采取补救措施或者赔偿损失等违约责任。诉讼时效一般是三年（第一百八十八条），从知道或者应当知道权利受到损害之日起算。拖得越久，越要先把证据留下来。</p>
-      <p className="guide-meta">发布于 2026-10-31 · 小觅法务</p>
+      <p className="guide-meta">发布于 2026-10-31 · 更新于 2026-12-16 · 小觅法务</p>
 
       <h2>先看合同怎么约定</h2>
       <p>《民法典》第五百零九条规定，当事人应当按照约定全面履行自己的义务。买卖合同里，买受人应当按照约定的数额和支付方式支付价款（第六百二十六条）。合同里重点看三处：付款金额与节点、逾期付款的违约金，以及争议解决方式。第五百八十五条规定，当事人可以约定一方违约时应当根据违约情况向对方支付一定数额的违约金，也可以约定因违约产生的损失赔偿额的计算方法。没有约定违约金的，还可以主张损失赔偿：第五百八十四条规定，损失赔偿额应当相当于因违约所造成的损失，包括合同履行后可以获得的利益，但是不得超过违约一方订立合同时预见到或者应当预见到的因违约可能造成的损失。</p>

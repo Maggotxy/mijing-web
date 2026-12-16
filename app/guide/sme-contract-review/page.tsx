@@ -5,16 +5,16 @@ import LegalSources from '@/components/legal-sources';
 
 export const metadata: Metadata = {
   title: '中小企业没有法务，怎么审合同 | 小觅法务',
-  description: '没有专职法务的中小企业，审合同先看什么、哪些条款不能漏、怎么留痕。小觅法务把合同审查变成可执行的日常流程。',
+  description: '没有专职法务的中小企业，审合同先看主体、标的、金额付款、期限解约、责任争议五件事，并保留审查与修改记录。小觅法务把合同审查变成可执行的日常流程。',
   alternates: { canonical: '/guide/sme-contract-review' },
   openGraph: {
     title: '中小企业没有法务，怎么审合同 | 小觅法务',
-    description: '没有专职法务的中小企业，审合同先看什么、哪些条款不能漏、怎么留痕。小觅法务把合同审查变成可执行的日常流程。',
+    description: '没有专职法务的中小企业，审合同先看主体、标的、金额付款、期限解约、责任争议五件事，并保留审查与修改记录。小觅法务把合同审查变成可执行的日常流程。',
     type: 'article',
     url: '/guide/sme-contract-review',
     images: [{ url: '/images/og-image.png', width: 1200, height: 630, alt: '小觅法务 · 企业法务 AI' }],
   },
-  twitter: { card: 'summary_large_image', title: '中小企业没有法务，怎么审合同 | 小觅法务', description: '没有专职法务的中小企业，审合同先看什么、哪些条款不能漏、怎么留痕。小觅法务把合同审查变成可执行的日常流程。', images: ['/images/og-image.png'] },
+  twitter: { card: 'summary_large_image', title: '中小企业没有法务，怎么审合同 | 小觅法务', description: '没有专职法务的中小企业，审合同先看主体、标的、金额付款、期限解约、责任争议五件事，并保留审查与修改记录。小觅法务把合同审查变成可执行的日常流程。', images: ['/images/og-image.png'] },
 };
 
 const faqs = [
@@ -32,11 +32,11 @@ const structuredData = {
     {
       '@type': 'Article',
       headline: '中小企业没有法务，怎么审合同',
-      description: '没有专职法务的中小企业，审合同先看什么、哪些条款不能漏、怎么留痕。小觅法务把合同审查变成可执行的日常流程。',
+      description: '没有专职法务的中小企业，审合同先看主体、标的、金额付款、期限解约、责任争议五件事，并保留审查与修改记录。小觅法务把合同审查变成可执行的日常流程。',
       author: { '@type': 'Organization', name: '小觅法务', url: 'https://mjvia.com/' },
       publisher: { '@type': 'Organization', name: '小觅法务', url: 'https://mjvia.com/' },
       datePublished: '2026-10-31',
-      dateModified: '2026-12-14',
+      dateModified: '2026-12-16',
       mainEntityOfPage: 'https://mjvia.com/guide/sme-contract-review',
       image: 'https://mjvia.com/images/og-image.png',
     },
@@ -67,8 +67,8 @@ export default function GuideSmeContractReview() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\u003c') }} />
       <p className="eyebrow">小觅法务 · 指南</p>
       <h1>中小企业没有法务，怎么审合同</h1>
-      <p className="lede">没有专职法务的中小企业，审合同先看什么、哪些条款不能漏、怎么留痕。小觅法务把合同审查变成可执行的日常流程。</p>
-      <p className="guide-meta">发布于 2026-10-31 · 小觅法务</p>
+      <p className="lede">没有专职法务的中小企业，审合同先看主体、标的、金额付款、期限解约、责任争议五件事，并保留审查与修改记录。小觅法务把合同审查变成可执行的日常流程。</p>
+      <p className="guide-meta">发布于 2026-10-31 · 更新于 2026-12-16 · 小觅法务</p>
 
       <h2>没有法务，不等于合同只能凭感觉签</h2>
       <p>很多中小企业签合同靠经验和信任：对方是熟人、模板是网上找的、条款看不懂就先签了。风险往往不在签约那一刻，而在履约、回款、解约时才暴露出来。审合同的目的不是把每一条都改成对自己最有利，而是先看清：这份合同让我承担了什么、对方承诺了什么、出了问题按什么规则处理。</p>

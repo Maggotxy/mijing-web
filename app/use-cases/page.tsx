@@ -7,7 +7,7 @@ import { contractUseCases } from '@/lib/use-cases';
 export const metadata: Metadata = {
   title: '合同审查适用场景｜采购、销售、服务与租赁 | 小觅法务',
   description:
-    '按采购、销售、服务和租赁四类高频合同场景，查看审查重点、待确认条件与 Word 修订流程。小觅法务先给意见，确认后再修改。',
+    '按采购、销售、服务和租赁四类高频合同场景，查看审查重点、待确认条件与 Word 修订流程。小觅法务先给意见，确认后再修改，帮助中小企业把合同风险变成可执行清单。',
   alternates: { canonical: '/use-cases' },
   openGraph: {
     title: '合同审查适用场景｜采购、销售、服务与租赁 | 小觅法务',
@@ -40,7 +40,7 @@ const structuredData = {
   url: 'https://mjvia.com/use-cases',
   inLanguage: 'zh-CN',
   datePublished: '2026-12-14',
-  dateModified: '2026-12-14',
+  dateModified: '2026-12-16',
   isPartOf: { '@id': 'https://mjvia.com/#website' },
   about: { '@id': 'https://mjvia.com/#software' },
   hasPart: contractUseCases.map((item) => ({
@@ -78,6 +78,18 @@ export default function UseCasesIndex() {
             </li>
           ))}
         </ul>
+
+        <h2>怎么选场景</h2>
+        <p>先看合同里哪一项最影响你的业务结果：采购看付款与验收，销售看回款与交付，服务看范围与变更，租赁看租期与退租。选一个最接近的场景，按清单逐项核对，再决定是否需要进一步审查。</p>
+
+        <h2>通用审查流程</h2>
+        <ol>
+          <li>上传合同并说明你代表的立场与关注事项。</li>
+          <li>取得对应原文的审查意见、待确认清单和相关指南。</li>
+          <li>逐条决定采纳、拒绝或先与对方谈判。</li>
+          <li>确认后生成修订稿并导出带修订标记的 Word。</li>
+        </ol>
+
         <nav className="guide-nav" aria-label="相关页面">
           <Link href="/product/contract-review">合同审查产品</Link>
           <Link href="/guide">全部指南</Link>

@@ -5,16 +5,16 @@ import LegalSources from '@/components/legal-sources';
 
 export const metadata: Metadata = {
   title: '合同审查重点看哪些条款 | 小觅法务',
-  description: '审合同先看哪几条、哪几类条款最容易埋雷、违约金和定金怎么写才有效。按《民法典》合同编逐条对照，附可直接用的检查清单。',
+  description: '审合同先看《民法典》合同编的八项基本内容，再重点检查格式条款、免责条款、定金与违约金。本文按条文逐项对照，并附可直接使用的合同审查清单。',
   alternates: { canonical: '/guide/contract-key-clauses' },
   openGraph: {
     title: '合同审查重点看哪些条款 | 小觅法务',
-    description: '审合同先看哪几条、哪几类条款最容易埋雷、违约金和定金怎么写才有效。按《民法典》合同编逐条对照，附可直接用的检查清单。',
+    description: '审合同先看《民法典》合同编的八项基本内容，再重点检查格式条款、免责条款、定金与违约金。本文按条文逐项对照，并附可直接使用的合同审查清单。',
     type: 'article',
     url: '/guide/contract-key-clauses',
     images: [{ url: '/images/og-image.png', width: 1200, height: 630, alt: '小觅法务 · 企业法务 AI' }],
   },
-  twitter: { card: 'summary_large_image', title: '合同审查重点看哪些条款 | 小觅法务', description: '审合同先看哪几条、哪几类条款最容易埋雷、违约金和定金怎么写才有效。按《民法典》合同编逐条对照，附可直接用的检查清单。', images: ['/images/og-image.png'] },
+  twitter: { card: 'summary_large_image', title: '合同审查重点看哪些条款 | 小觅法务', description: '审合同先看《民法典》合同编的八项基本内容，再重点检查格式条款、免责条款、定金与违约金。本文按条文逐项对照，并附可直接使用的合同审查清单。', images: ['/images/og-image.png'] },
 };
 
 const faqs = [
@@ -32,11 +32,11 @@ const structuredData = {
     {
       '@type': 'Article',
       headline: '合同审查重点看哪些条款',
-      description: '审合同先看哪几条、哪几类条款最容易埋雷、违约金和定金怎么写才有效。按《民法典》合同编逐条对照，附可直接用的检查清单。',
+      description: '审合同先看《民法典》合同编的八项基本内容，再重点检查格式条款、免责条款、定金与违约金。本文按条文逐项对照，并附可直接使用的合同审查清单。',
       author: { '@type': 'Organization', name: '小觅法务', url: 'https://mjvia.com/' },
       publisher: { '@type': 'Organization', name: '小觅法务', url: 'https://mjvia.com/' },
       datePublished: '2026-10-31',
-      dateModified: '2026-12-14',
+      dateModified: '2026-12-16',
       mainEntityOfPage: 'https://mjvia.com/guide/contract-key-clauses',
       image: 'https://mjvia.com/images/og-image.png',
     },
@@ -67,8 +67,8 @@ export default function GuideContractKeyClauses() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\u003c') }} />
       <p className="eyebrow">小觅法务 · 指南</p>
       <h1>合同审查重点看哪些条款</h1>
-      <p className="lede">审合同先看哪几条、哪几类条款最容易埋雷、违约金和定金怎么写才有效。按《民法典》合同编逐条对照，附可直接用的检查清单。</p>
-      <p className="guide-meta">发布于 2026-10-31 · 小觅法务</p>
+      <p className="lede">审合同先看《民法典》合同编的八项基本内容，再重点检查格式条款、免责条款、定金与违约金。本文按条文逐项对照，并附可直接使用的合同审查清单。</p>
+      <p className="guide-meta">发布于 2026-10-31 · 更新于 2026-12-16 · 小觅法务</p>
 
       <h2>答案先说：先看这八条，再看三类高危条款</h2>
       <p>《民法典》第四百七十条列了合同一般包括的八项内容：当事人的姓名或者名称和住所；标的；数量；质量；价款或者报酬；履行期限、地点和方式；违约责任；解决争议的方法。审合同的第一遍，就按这八项逐项打勾——缺哪一项，先问清楚再往下看。第二遍再看三类最容易出事的条款：格式条款、免责条款、定金与违约金。两遍看完，一份合同的风险轮廓基本就清楚了。</p>

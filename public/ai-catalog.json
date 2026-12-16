@@ -16,7 +16,7 @@
     { "@type": "WebPage", "name": "采购合同审查", "url": "https://mjvia.com/use-cases/procurement-contract-review", "description": "供应商主体、付款、验收、交付、违约与解除检查" },
     { "@type": "WebPage", "name": "销售合同审查", "url": "https://mjvia.com/use-cases/sales-contract-review", "description": "客户信用、回款、交付验收、质保与责任限制检查" },
     { "@type": "WebPage", "name": "服务合同审查", "url": "https://mjvia.com/use-cases/service-contract-review", "description": "服务范围、交付物、验收、变更与知识产权检查" },
-    { "@type": "WebPage", "name": "租赁合同审查", "url": "https://mjvia.com/use-cases/lease-contract-review", "description": "租期、租金押金、维修、续租与退租成本检查" },
+    { "@type": "WebPage", "name": "租赁合同审查", "url": "https://mjvia.com/use-cases/lease-contract-review", "description": "按主体、租赁物、租金押金、租期续租、维修责任、提前退租、转租和争议解决逐项审查，确认后再生成 Word 修订" },
     { "@type": "WebPage", "name": "用工预检", "url": "https://mjvia.com/product/hr-precheck", "description": "入职文件核对、解除风险预检与经济补偿测算" },
     { "@type": "WebPage", "name": "企业知识", "url": "https://mjvia.com/product/knowledge", "description": "留存公司资料、企业规则与历史处理记录" },
     { "@type": "WebPage", "name": "价格", "url": "https://mjvia.com/pricing", "description": "人民币 4,980 元/年，包含合同审查、用工预检与企业知识管理" },

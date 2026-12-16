@@ -16,7 +16,7 @@ export default function UseCasePage({ item }: { item: UseCase }) {
         description: item.description,
         inLanguage: 'zh-CN',
         datePublished: '2026-12-14',
-        dateModified: '2026-12-14',
+        dateModified: item.updated ?? '2026-12-14',
         isPartOf: { '@id': 'https://mjvia.com/#website' },
         about: { '@id': 'https://mjvia.com/#software' },
         mainEntityOfPage: url,
@@ -79,7 +79,7 @@ export default function UseCasePage({ item }: { item: UseCase }) {
         <p className="eyebrow">小觅法务 · {item.eyebrow}</p>
         <h1>{item.title}</h1>
         <p className="lede">{item.lede}</p>
-        <p className="guide-meta">更新于 2026-12-14 · 小觅法务</p>
+        <p className="guide-meta">更新于 {item.updated ?? '2026-12-14'} · 小觅法务</p>
 
         <h2>这类合同最容易卡在哪</h2>
         <div className="flow">
