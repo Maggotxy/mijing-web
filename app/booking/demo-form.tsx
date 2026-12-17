@@ -69,7 +69,7 @@ export default function DemoForm() {
     };
 
     try {
-      const res = await fetch('/api/demo', {
+      const res = await fetch('/api/booking', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),
