@@ -145,3 +145,9 @@ sitemap.xml 实际由 jumphost39 的 Caddy 从 /srv/docker/nas-tunnel/seo/sitema
 - 官网 main 代码 502eac1：统一站内预约链接、canonical、分享信息、结构化数据和 sitemap。旧文章、二维码使用的 /demo 由 vinext 永久跳转到 /booking，保留查询参数。/api/demo 收集接口及企微推送不变。
 - craft:/home/sivita/mijing/mijing-preview 保留未发布的首页改版。D:/Development/mijing-web 干净镜像快进至同一提交，vinext 清理本地 dist 根目录遇到 EPERM，使用项目配置 vite build 构建。tar 经 SSH 传送生成的静态块、清单及服务端产物到既有 dist，执行 systemctl --user restart mjvia-web.service，未改动工作台或代理。
 - 官网和收集服务 active；公网首页两个预约入口均指向 /booking，旧地址 308 后 200，带 utm_source=wechat 的链接保留参数。预约页标题、表单、canonical、sitemap 正常，表单脚本 HTTP 200。未提交预约。
+
+## 2026-12-17 12:48｜官网预约表单与看板路径统一
+
+- 官网 main 3bd1610，craft:/home/sivita/mijing/mijing-preview。表单改用 /api/booking，原 /api/demo 在 Nginx 内部转发，不对旧表单发客户端跳转。收集、去重、保存、企微通知仍由原 3104 服务处理。只读看板 /admin/booking/ 使用原 3106 服务、认证和禁止索引设置，旧书签迁移，既有数据和导出路径仍走认证。
+- ops/nginx-mjvia-site.conf 与 ops/demo-admin/demo-admin.html 分别同步至 /etc/nginx/conf.d/mjvia-site.conf、~/mjvia/demo-admin.html。nginx -t 通过（保留其他域名原有警告），reload 后启用。D:/Development/mijing-web 快进至同一提交，项目 Vite 构建，tar 经 SSH 传输 dist 内生成文件，重启 mjvia-web.service。未上线的产品页改版只更新了链接，保留在原工作区，未纳入正式版本。
+- 公网 /demo 保留来源参数转至 /booking；线上脚本请求 /api/booking。空请求收到表单必填提示，未创建预约。看板旧地址 308 跳至新址；新旧数据入口匿名访问均为 401，带 no-store/noindex。官网、看板、收集、企业微信隧道均 active，收集端健康响应正常，未发送企业微信消息。
