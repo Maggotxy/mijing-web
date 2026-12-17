@@ -139,3 +139,9 @@ sitemap.xml 实际由 jumphost39 的 Caddy 从 /srv/docker/nas-tunnel/seo/sitema
 - 元数据移除无用 `keywords`、非标准 `dateUpdate` 和 RSS alternate；保留 title、description、canonical、robots、OpenGraph、Twitter 与必要结构化数据。
 - Nginx、Caddy 与 SEO CI 同步移除 AI/RSS 路由，并增加已下线入口 404 回归检查。
 - 本地构建通过；31 个 sitemap URL、46 个内链均 200，标题与描述均唯一，已删除入口全部 404，桌面与手机首页实看正常。
+
+## 2026-12-17 12:17｜预约产品演示使用 /booking
+
+- 官网 main 代码 502eac1：统一站内预约链接、canonical、分享信息、结构化数据和 sitemap。旧文章、二维码使用的 /demo 由 vinext 永久跳转到 /booking，保留查询参数。/api/demo 收集接口及企微推送不变。
+- craft:/home/sivita/mijing/mijing-preview 保留未发布的首页改版。D:/Development/mijing-web 干净镜像快进至同一提交，vinext 清理本地 dist 根目录遇到 EPERM，使用项目配置 vite build 构建。tar 经 SSH 传送生成的静态块、清单及服务端产物到既有 dist，执行 systemctl --user restart mjvia-web.service，未改动工作台或代理。
+- 官网和收集服务 active；公网首页两个预约入口均指向 /booking，旧地址 308 后 200，带 utm_source=wechat 的链接保留参数。预约页标题、表单、canonical、sitemap 正常，表单脚本 HTTP 200。未提交预约。
