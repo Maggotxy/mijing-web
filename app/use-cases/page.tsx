@@ -100,7 +100,7 @@ export default function UseCasesIndex() {
           <p>
             不确定属于哪一类？直接用一份真实合同预约演示，我们会按你的业务场景走一遍。
           </p>
-          <Link className="pill light" href="/demo">
+          <Link className="pill light" href="/booking">
             预约演示<span>→</span>
           </Link>
         </div>

@@ -136,7 +136,7 @@ export default function UseCasePage({ item }: { item: UseCase }) {
 
         <div className="guide-cta">
           <p>用一份你正在处理的合同，看看审查意见能不能对上实际风险。</p>
-          <Link className="pill light" href="/demo">
+          <Link className="pill light" href="/booking">
             预约 15–20 分钟演示<span>→</span>
           </Link>
         </div>

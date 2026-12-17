@@ -76,7 +76,7 @@ export default function Contact() {
 
       <div className="contact-demo">
         <p>想先看一遍再决定？用你手上的一份合同，我们 15–20 分钟走一遍审查、修订、起草和提醒。</p>
-        <a className="pill" href="/demo">预约演示<span>→</span></a>
+        <a className="pill" href="/booking">预约演示<span>→</span></a>
       </div>
 
       <h2>电话</h2>

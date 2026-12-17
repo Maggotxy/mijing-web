@@ -126,7 +126,7 @@ export default function Pricing() {
           </ul>
         </div>
         <p className="price-demo-note">
-          想先看一遍再决定？<a href="/demo">预约 15–20 分钟演示，用你自己的合同走一遍 →</a>
+          想先看一遍再决定？<a href="/booking">预约 15–20 分钟演示，用你自己的合同走一遍 →</a>
         </p>
 
       </section>

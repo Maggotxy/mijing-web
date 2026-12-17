@@ -25,7 +25,7 @@ export default function Analytics() {
       const href = target?.getAttribute('href') || '';
       if (href.startsWith('https://app.mjvia.com')) {
         trackEvent('click_workbench', { href });
-      } else if (href === '/demo' || href.startsWith('/demo')) {
+      } else if (href === '/booking' || href.startsWith('/booking?')) {
         trackEvent('click_demo', { href });
       } else if (href.startsWith('tel:')) {
         trackEvent('click_phone', { href });

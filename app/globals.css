@@ -271,7 +271,7 @@
 .hero h1 span.hero-brand-line{display:block;font-size:clamp(12px,1.05vw,15px);letter-spacing:.18em;text-indent:.18em;opacity:.85;margin-bottom:clamp(14px,1.6vh,22px);font-weight:400}
 @media(max-width:760px){.hero h1 span.hero-brand-line{font-size:12px;letter-spacing:.14em;text-indent:.14em;margin-bottom:12px}}
 
-/* 预约演示页（/demo）：表单。字段全部用 .demo- 前缀，避免与 .guide 正文样式打架 */
+/* 预约演示页（/booking）：表单。字段全部用 .demo- 前缀，避免与 .guide 正文样式打架 */
 .demo-form{margin-top:34px;display:grid;gap:26px}
 .demo-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .demo-field{display:grid;gap:9px;min-width:0}

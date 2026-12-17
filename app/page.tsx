@@ -668,7 +668,7 @@ export default function Home() {
                   <ArrowUpRight size={18} />
                 </span>
               </a>
-              <a className="pill light" href="/demo">
+              <a className="pill light" href="/booking">
                 预约演示{' '}
                 <span>
                   <ArrowUpRight size={18} />

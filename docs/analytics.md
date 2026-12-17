@@ -14,7 +14,7 @@
 ## 自动事件
 
 - `click_workbench`：点击进入 `app.mjvia.com`
-- `click_demo`：点击站内 `/demo` 预约演示入口
+- `click_demo`：点击站内 `/booking` 预约演示入口
 - `click_phone`：点击 `tel:` 电话链接
 - `click_email`：点击 `mailto:` 邮箱链接
 - `demo_submit`：预约演示接口确认成功后触发，只带公司规模、行业和关注项，不带姓名、手机号或邮箱

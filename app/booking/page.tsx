@@ -10,12 +10,12 @@ const description =
 export const metadata: Metadata = {
   title,
   description,
-  alternates: { canonical: '/demo' },
+  alternates: { canonical: '/booking' },
   openGraph: {
     title,
     description,
     type: 'website',
-    url: '/demo',
+    url: '/booking',
     images: [{ url: '/images/og-image.png', width: 1200, height: 630, alt: '小觅法务 · 企业法务 AI' }],
   },
   twitter: { card: 'summary_large_image', title, description, images: ['/images/og-image.png'] },
@@ -32,19 +32,19 @@ const structuredData = {
   '@graph': [
     {
       '@type': 'WebPage',
-      '@id': 'https://mjvia.com/demo',
-      url: 'https://mjvia.com/demo',
+      '@id': 'https://mjvia.com/booking',
+      url: 'https://mjvia.com/booking',
       name: title,
       description,
       inLanguage: 'zh-CN',
       isPartOf: { '@id': 'https://mjvia.com/#website' },
       about: { '@id': 'https://mjvia.com/#organization' },
       datePublished: '2026-12-13',
-      dateModified: '2026-12-16',
+      dateModified: '2026-12-17',
     },
     {
       '@type': 'FAQPage',
-      '@id': 'https://mjvia.com/demo#faq',
+      '@id': 'https://mjvia.com/booking#faq',
       mainEntity: faqs.map(({ q, a }) => ({
         '@type': 'Question',
         name: q,
@@ -55,7 +55,7 @@ const structuredData = {
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: '首页', item: 'https://mjvia.com/' },
-        { '@type': 'ListItem', position: 2, name: '预约演示', item: 'https://mjvia.com/demo' },
+        { '@type': 'ListItem', position: 2, name: '预约演示', item: 'https://mjvia.com/booking' },
       ],
     },
   ],
@@ -71,7 +71,7 @@ export default function Demo() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\u003c') }}
         />
         <p className="eyebrow">小觅法务 · 预约演示</p>
-        <h1>预约演示</h1>
+        <h1>预约产品演示</h1>
         <DemoForm />
 
         <h2>演示会覆盖什么</h2>

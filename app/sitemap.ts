@@ -159,8 +159,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
-      url: 'https://mjvia.com/demo',
-      lastModified: publishedDec16,
+      url: 'https://mjvia.com/booking',
+      lastModified: new Date('2026-12-17T00:00:00+08:00'),
       changeFrequency: 'monthly',
       priority: 0.9,
     },
