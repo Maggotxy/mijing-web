@@ -151,3 +151,9 @@ sitemap.xml 实际由 jumphost39 的 Caddy 从 /srv/docker/nas-tunnel/seo/sitema
 - 官网 main 3bd1610，craft:/home/sivita/mijing/mijing-preview。表单改用 /api/booking，原 /api/demo 在 Nginx 内部转发，不对旧表单发客户端跳转。收集、去重、保存、企微通知仍由原 3104 服务处理。只读看板 /admin/booking/ 使用原 3106 服务、认证和禁止索引设置，旧书签迁移，既有数据和导出路径仍走认证。
 - ops/nginx-mjvia-site.conf 与 ops/demo-admin/demo-admin.html 分别同步至 /etc/nginx/conf.d/mjvia-site.conf、~/mjvia/demo-admin.html。nginx -t 通过（保留其他域名原有警告），reload 后启用。D:/Development/mijing-web 快进至同一提交，项目 Vite 构建，tar 经 SSH 传输 dist 内生成文件，重启 mjvia-web.service。未上线的产品页改版只更新了链接，保留在原工作区，未纳入正式版本。
 - 公网 /demo 保留来源参数转至 /booking；线上脚本请求 /api/booking。空请求收到表单必填提示，未创建预约。看板旧地址 308 跳至新址；新旧数据入口匿名访问均为 401，带 no-store/noindex。官网、看板、收集、企业微信隧道均 active，收集端健康响应正常，未发送企业微信消息。
+
+## 2026-12-22 北京时间，官网试用入口与公开合同案例
+
+- 官网发布 5401f04e859f9f9fe4e0d4708b647d10f9daaca8。沿用原有视觉，首页提供直接试用与真实案例。设备采购、节能服务和厂房租赁基于公开披露的合同条款，问答和 Word 修订为演示，均附出处。调整 360px 导航、案例锚点偏移和价格等页面的试用入口。
+- Windows 主线执行项目 Vite 构建，经 SSH 传送既有 dist 的静态块、清单、3 份 docx 和服务端产物到 craft 既有运行目录，重启 mjvia-web.service，未覆盖服务器上未发布的源码改版。12 月 21 日 17:31:58 UTC 重新就绪。服务端入口与 3 份 Word 校验值均与本机构建相符。
+- 桌面 Word 16 打开 3 个样例，每个 1 页、2 处原生修订。公网电脑 Chromium 与触屏模拟 WebKit 分别切换 3 个案例，查看依据与修订，6 次下载均与原产物字节一致。360px 和 1440px 直达案例定位、价格页宽度复核通过。两次从首页进入工作台注册页均正确预填，渠道请求 204，后台只增加 2 次该入口到访。未在生产提交预约、开户或创建订单。
