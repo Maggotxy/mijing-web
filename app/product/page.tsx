@@ -1,4 +1,5 @@
 import SiteFooter from '@/components/site-footer';
+import { signup } from '@/lib/trial';
 import type { Metadata } from 'next';
 import GuideHeader from '@/components/guide-header';
 
@@ -267,8 +268,8 @@ export default function Product() {
 
       <div className="product-cta">
         <p>进入工作台，从一份合同开始，看看它能不能接住你手上的活。</p>
-        <a className="pill light" href="https://app.mjvia.com">
-          进入工作台<span>→</span>
+        <a className="pill light" href={signup}>
+          免费试用<span>→</span>
         </a>
       </div>
 

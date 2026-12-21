@@ -1,5 +1,6 @@
 import { ArrowUpRight } from 'lucide-react';
 import type { ReactNode } from 'react';
+import { signup } from '@/lib/trial';
 
 const DEFAULT_NAV = (
   <>
@@ -35,6 +36,8 @@ export default function SiteFooter({ nav }: { nav?: ReactNode }) {
         </a>
         <nav aria-label="页脚导航">
           {nav ?? DEFAULT_NAV}
+          <a href="/#cases">公开案例</a>
+          <a href={signup}>免费试用</a>
           <a href="https://app.mjvia.com">进入工作台</a>
         </nav>
         <a href="#top" className="back-top">

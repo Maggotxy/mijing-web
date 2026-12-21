@@ -76,7 +76,9 @@ export default function DemoForm() {
       });
       if (!res.ok) {
         const body = await res.json().catch(() => null);
-        throw new Error((body && body.error) || `提交失败（${res.status}），请稍后重试`);
+        const message = body && typeof body === 'object' && 'error' in body && typeof body.error === 'string'
+          ? body.error.trim() : '';
+        throw new Error(message || `提交失败（${res.status}），请稍后重试`);
       }
       trackEvent('demo_submit', {
         scale: payload.scale,

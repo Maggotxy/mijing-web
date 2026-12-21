@@ -24,7 +24,7 @@ export default function Analytics() {
         event.target instanceof Element ? event.target.closest('a') : null;
       const href = target?.getAttribute('href') || '';
       if (href.startsWith('https://app.mjvia.com')) {
-        trackEvent('click_workbench', { href });
+        trackEvent(href.includes('#signup=') ? 'click_trial' : 'click_workbench', { href: href.split(/[?#]/)[0] });
       } else if (href === '/booking' || href.startsWith('/booking?')) {
         trackEvent('click_demo', { href });
       } else if (href.startsWith('tel:')) {

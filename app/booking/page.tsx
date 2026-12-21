@@ -1,4 +1,5 @@
 import SiteFooter from '@/components/site-footer';
+import { signup } from '@/lib/trial';
 import GuideHeader from '@/components/guide-header';
 import type { Metadata } from 'next';
 import DemoForm from './demo-form';
@@ -72,6 +73,7 @@ export default function Demo() {
         />
         <p className="eyebrow">小觅法务 · 预约演示</p>
         <h1>预约产品演示</h1>
+        <p>想先自己看看？<a href="/#cases">打开公开案例</a>，或<a href={signup}>免费试用</a>，都不用预约。</p>
         <DemoForm />
 
         <h2>演示会覆盖什么</h2>

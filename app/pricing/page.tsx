@@ -1,4 +1,5 @@
 import SiteFooter from '@/components/site-footer';
+import { signup, trialTerms } from '@/lib/trial';
 import type { Metadata } from 'next';
 import GuideHeader from '@/components/guide-header';
 
@@ -27,7 +28,7 @@ const faqs = [
   },
   {
     q: '可以先试用吗？',
-    a: '可以联系我们了解当前的试用方式。我们更希望你先拿一份真实的合同试一次，看审查意见对不对得上你关心的问题。',
+    a: trialTerms,
   },
   {
     q: '能开发票吗？',
@@ -103,8 +104,7 @@ export default function Pricing() {
         <p className="eyebrow">小觅法务 · 价格</p>
         <h1>一个价格，三项能力</h1>
         <p className="lede">
-          按年收费，人民币 4,980 元/年。合同审查、用工预检、企业知识都在里面，不按次数另收，
-          也没有“基础版只能审三份”这种限制。
+          年度服务为人民币 4,980 元，含合同审查、用工预检和企业知识管理。可先免费试用，开通年度服务需另行确认。
         </p>
       </div>
 
@@ -114,7 +114,7 @@ export default function Pricing() {
             <div className="price-amount">
               ¥4,980<span>/ 年</span>
             </div>
-            <a className="pill" href="https://app.mjvia.com">进入工作台<span>→</span></a>
+            <a className="pill" href={signup}>免费试用<span>→</span></a>
           </div>
           <ul className="price-list">
             <li>合同审查：按原文逐条看，审查与修改分开</li>
@@ -139,7 +139,7 @@ export default function Pricing() {
           <div className="flow-step">
             <span className="flow-num">STEP 01</span>
             <h3>进工作台</h3>
-            <p>用手机号或邮箱登录 app.mjvia.com。</p>
+            <p>用推广链接注册，邀请码已填好。已有账号可直接登录工作台。</p>
           </div>
           <div className="flow-step">
             <span className="flow-num">STEP 02</span>

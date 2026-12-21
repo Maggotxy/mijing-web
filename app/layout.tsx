@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import Analytics from '@/components/analytics';
 import './globals.css';
-const title = '小觅法务｜中小企业企业法务 AI：合同审查、起草与修订';
+const title = '小觅法务｜面向中小企业的法务 AI，合同审查、起草与修订';
 const description = '小觅法务面向中小企业日常经营，提供合同审查、起草、Word 修订、用工预检、履约提醒与企业法务咨询。结合合同原文和企业立场，确认后再修改，处理过程与来源可追溯。按年 4,980 元。';
 const publishedDate = '2026-10-28';
 const modifiedDate = '2026-12-14';

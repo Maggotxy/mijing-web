@@ -1,6 +1,9 @@
 'use client';
 
 import SiteFooter from '@/components/site-footer';
+import PublicCases from '@/components/public-cases';
+import caseStyles from '@/components/public-cases.module.css';
+import { signup } from '@/lib/trial';
 import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import { faqs } from './faq';
@@ -438,13 +441,11 @@ export default function Home() {
           <div className="hero-content">
             <h1><span className="hero-brand-line">小觅法务 · 企业法务 AI</span><span>纷繁之中，</span><span>自有明径。</span></h1>
             <div className="hero-bottom">
-              <p>小觅法务，天津觅径科技有限公司自研的企业法务智能操作系统。面向中小企业的合同审查、起草、Word 修订、用工预检与履约提醒，结合原文和企业立场，确认后再修改，让每一步有据可查。</p>
-              <a href="#approach" className="pill light">
-                探索小觅法务{' '}
-                <span>
-                  <ArrowDown size={17} />
-                </span>
-              </a>
+              <p>上传一份合同，看清付款、验收和违约风险。对方发来新版本，接着对照改动、追问细节，导出带修订痕迹的 Word。</p>
+              <div className={caseStyles.heroActions}>
+                <a href={signup} className="pill light">免费试用 <span><ArrowUpRight size={17} /></span></a>
+                <a href="#cases" className={caseStyles.heroCases}>看真实合同 <ArrowDown size={16} /></a>
+              </div>
             </div>
           </div>
           <div className="hero-foot">
@@ -645,6 +646,7 @@ export default function Home() {
             </div>
           </div>
         </section>
+        <PublicCases />
         <section className="closing section-pad" id="contact">
           <div className="closing-top">
             <span className="eyebrow">YOUR BUSINESS. A CLEARER PATH.</span>
@@ -659,11 +661,11 @@ export default function Home() {
             </h2>
             <div className="closing-invitation">
               <p>你公司的日常法务，小觅法务能帮到哪一步？</p>
-              <p>进入工作台，从一份合同开始，了解与你业务相关的使用方式。</p>
+              <p>可以直接试用，也可以预约演示，和我们一起看一份合同。</p>
             </div>
             <div className="closing-actions">
-              <a className="pill" href="https://app.mjvia.com">
-                进入工作台{' '}
+              <a className="pill" href={signup}>
+                免费试用{' '}
                 <span>
                   <ArrowUpRight size={18} />
                 </span>
