@@ -1,11 +1,11 @@
 import SiteFooter from '@/components/site-footer';
-import { signup, trialTerms } from '@/lib/trial';
+import { signup, trialTerms, annualAmount, annualLabel, annualPrice, annualTerms } from '@/lib/trial';
 import type { Metadata } from 'next';
 import GuideHeader from '@/components/guide-header';
 
-const title = '价格与购买｜4,980 元/年 | 小觅法务';
+const title = `价格与购买｜${annualLabel} | 小觅法务`;
 const description =
-  '小觅法务按年收费，人民币 4,980 元/年，含合同审查、用工预检与企业知识三项能力。了解包含内容、如何开始、开票与采购流程，或直接电话联系。';
+  `小觅法务按年收费，人民币 ${annualLabel}，含合同审查、用工预检与企业知识三项能力。了解包含内容、如何开始、开票与采购流程，或直接电话联系。`;
 
 export const metadata: Metadata = {
   title,
@@ -23,8 +23,8 @@ export const metadata: Metadata = {
 
 const faqs = [
   {
-    q: '4,980 元包含什么？',
-    a: '包含合同审查、用工预检、企业知识管理三项能力，以及修订结果导出与原件、处理记录留存。按年计费，不按次数另收。',
+    q: `${annualAmount} 元包含什么？`,
+    a: '包括合同审查与起草、回稿对照、Word 修订、用工预检、公司规则、履约提醒和企业法务咨询。' + annualTerms,
   },
   {
     q: '可以先试用吗？',
@@ -59,13 +59,13 @@ const structuredData = {
       brand: { '@type': 'Brand', name: '小觅法务' },
       offers: {
         '@type': 'Offer',
-        price: '4980',
+        price: String(annualPrice),
         priceCurrency: 'CNY',
         availability: 'https://schema.org/InStock',
         url: 'https://mjvia.com/pricing',
         priceSpecification: {
           '@type': 'UnitPriceSpecification',
-          price: '4980',
+          price: String(annualPrice),
           priceCurrency: 'CNY',
           unitText: '年',
         },
@@ -104,7 +104,7 @@ export default function Pricing() {
         <p className="eyebrow">小觅法务 · 价格</p>
         <h1>一个价格，三项能力</h1>
         <p className="lede">
-          年度服务为人民币 4,980 元，含合同审查、用工预检和企业知识管理。可先免费试用，开通年度服务需另行确认。
+          年度服务为人民币 {annualAmount} 元，含合同审查、用工预检和企业知识管理。可先免费试用，开通年度服务需另行确认。
         </p>
       </div>
 
@@ -112,21 +112,21 @@ export default function Pricing() {
         <div className="price-card">
           <div className="price-left">
             <div className="price-amount">
-              ¥4,980<span>/ 年</span>
+              ¥{annualAmount}<span>/ 年</span>
             </div>
             <a className="pill" href={signup}>免费试用<span>→</span></a>
           </div>
           <ul className="price-list">
-            <li>合同审查：按原文逐条看，审查与修改分开</li>
+            <li>合同审查、起草与回稿对照，明确授权后再改稿</li>
             <li>用工预检：入职核对、离职与解除风险预检</li>
             <li>企业知识：公司资料、企业规则、历史记录留存</li>
-            <li>修订结果导出带修订标记的 Word</li>
+            <li>可导出修订版 Word，定稿后可设置履约提醒</li>
             <li>原件与处理记录留存，可复核可追溯</li>
-            <li>面向团队自助使用，不强制实施与定制交付</li>
+            <li>企业内部共享年度服务额度，具体权益以订单为准</li>
           </ul>
         </div>
         <p className="price-demo-note">
-          想先看一遍再决定？<a href="/booking">预约 15–20 分钟演示，用你自己的合同走一遍 →</a>
+          想先看一遍再决定？<a href="/booking">预约 15–20 分钟演示，可使用虚构样稿 →</a>
         </p>
 
       </section>
@@ -143,8 +143,8 @@ export default function Pricing() {
           </div>
           <div className="flow-step">
             <span className="flow-num">STEP 02</span>
-            <h3>拿一份真合同</h3>
-            <p>上传你手上正在处理的合同，说明你代表哪一方。</p>
+            <h3>挑一份样稿</h3>
+            <p>先用虚构样稿，说明你代表哪一方。上传企业文件前请确认授权，按需脱敏。</p>
           </div>
           <div className="flow-step">
             <span className="flow-num">STEP 03</span>

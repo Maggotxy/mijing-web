@@ -1,3 +1,4 @@
+import { annualLabel } from '@/lib/trial';
 import SiteFooter from '@/components/site-footer';
 import type { Metadata } from 'next';
 import GuideHeader from '@/components/guide-header';
@@ -89,7 +90,7 @@ export default function Terms() {
 
       <h2>五、费用</h2>
       <p>
-        小觅法务按年收费，标准价格为人民币 4,980 元/年，具体价格、服务范围与开票方式以购买页面或双方另行确认的内容为准。服务到期后，如未续费，我们将停止提供相应功能，并按<a href="/privacy">隐私政策</a>处理你的数据。
+        小觅法务按年收费，标准价格为人民币 {annualLabel}，具体价格、服务范围与开票方式以购买页面或双方另行确认的内容为准。服务到期后，如未续费，我们将停止提供相应功能，并按<a href="/privacy">隐私政策</a>处理你的数据。
       </p>
 
       <h2>六、知识产权</h2>

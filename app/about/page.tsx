@@ -1,10 +1,11 @@
+import { annualAmount, annualTerms } from '@/lib/trial';
 import SiteFooter from '@/components/site-footer';
 import type { Metadata } from 'next';
 import GuideHeader from '@/components/guide-header';
 
 const title = '关于小觅法务｜是什么、怎么用、收费多少';
 const description =
-  '小觅法务是天津觅径科技有限公司自研企业法务 AI，面向没有专职法务的中小企业，做合同审查、用工预检与企业知识管理。按年 4,980 元。不是律师事务所，也不出具执业法律意见。';
+  `小觅法务是天津觅径科技有限公司自研企业法务 AI，面向没有专职法务的中小企业，做合同审查、用工预检与企业知识管理。按年 ${annualAmount} 元。不是律师事务所，也不出具执业法律意见。`;
 
 export const metadata: Metadata = {
   title,
@@ -27,7 +28,7 @@ const faqs = [
   },
   {
     q: '小觅法务怎么收费？',
-    a: '按年收费，人民币 4,980 元/年。包含合同审查、合同起草、用工预检与企业知识管理的完整使用权，不限单份合同数量。开票与对公付款方式见价格页。',
+    a: annualTerms,
   },
   {
     q: '小觅法务是律师事务所吗？',
@@ -108,7 +109,7 @@ export default function About() {
       <ol>
         <li><strong>上传与说明</strong>：上传合同原件，说明你代表哪一方、这笔交易你最在意什么。</li>
         <li><strong>按原文审查</strong>：意见逐条对应合同条款，指出问题在哪、为什么是问题、按你的立场意味着什么。</li>
-        <li><strong>确认后再改</strong>：审查保持只读。你勾选要采纳的意见，系统才按当前版本生成带修订标记的 Word。</li>
+        <li><strong>确认后再改</strong>：单独审查不改正文。明确提出修改或采纳建议后，可从当前版本导出带修订标记的 Word。</li>
         <li><strong>留痕与导出</strong>：原件、处理记录、修订版本都保留，可随时回看当时为什么这么改。</li>
       </ol>
       <p>
@@ -130,7 +131,7 @@ export default function About() {
 
       <h2>价格</h2>
       <p>
-        按年收费，人民币 <strong>4,980 元/年</strong>，不限单份合同数量。包含合同审查、合同起草、用工预检与企业知识管理的完整使用权。开票、对公付款与采购流程，见
+        {annualTerms}开票、对公付款与采购流程，见
         <a href="/pricing">价格与购买</a>。
       </p>
 

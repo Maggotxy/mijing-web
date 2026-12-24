@@ -1,4 +1,4 @@
-import { trialTerms } from '@/lib/trial';
+import { trialTerms, annualTerms } from '@/lib/trial';
 
 export const faqs = [
   { question: '免费试用包含哪些服务？', answer: trialTerms },
@@ -29,7 +29,7 @@ export const faqs = [
   },
   {
     "question": "小觅法务怎么收费？",
-    "answer": "小觅法务按年收费，人民币 4,980 元/年。"
+    "answer": annualTerms
   },
   {
     "question": "小觅法务是律师事务所吗？",

@@ -1,11 +1,11 @@
 import SiteFooter from '@/components/site-footer';
-import { signup } from '@/lib/trial';
+import { signup, annualAmount, annualLabel, annualPrice, annualTerms } from '@/lib/trial';
 import type { Metadata } from 'next';
 import GuideHeader from '@/components/guide-header';
 
 const title = '产品介绍｜合同审查、用工预检与企业知识 | 小觅法务';
 const description =
-  '小觅法务产品介绍：按合同原文与企业立场逐条审查，审查与修改分开，确认后再生成修订；入职材料核对与离职解除风险预检；公司资料、规则与历史记录留存。按年 4,980 元。';
+  `小觅法务产品介绍：按合同原文与企业立场逐条审查，审查与修改分开，确认后再生成修订；入职材料核对与离职解除风险预检；公司资料、规则与历史记录留存。按年 ${annualAmount} 元。`;
 
 export const metadata: Metadata = {
   title,
@@ -44,7 +44,7 @@ const faqs = [
   },
   {
     q: '怎么收费？',
-    a: '按年收费，人民币 4,980 元/年。具体服务范围与开票方式见价格页，或直接联系我们。',
+    a: annualTerms,
   },
 ];
 
@@ -69,19 +69,19 @@ const structuredData = {
       '@id': 'https://mjvia.com/product#product',
       name: '小觅法务',
       description:
-        '面向中小企业日常法务的企业法务 AI：合同审查、用工预检与企业知识管理。按年收费，人民币 4,980 元/年。',
+        `面向中小企业日常法务的企业法务 AI：合同审查、用工预检与企业知识管理。按年收费，人民币 ${annualLabel}。`,
       brand: { '@type': 'Brand', name: '小觅法务' },
       url: 'https://mjvia.com/product',
       category: 'BusinessApplication',
       offers: {
         '@type': 'Offer',
-        price: '4980',
+        price: String(annualPrice),
         priceCurrency: 'CNY',
         availability: 'https://schema.org/InStock',
         url: 'https://mjvia.com/pricing',
         priceSpecification: {
           '@type': 'UnitPriceSpecification',
-          price: '4980',
+          price: String(annualPrice),
           priceCurrency: 'CNY',
           unitText: '年',
         },
@@ -124,7 +124,7 @@ export default function Product() {
           小觅法务是面向中小企业的企业法务 AI。三件事：合同先审清再签，用工材料先核对再办，公司的规则和记录留下来。
           没有专职法务，也能把这几件事做得有依据、可复核。
         </p>
-        <p className="guide-meta">天津觅径科技有限公司 · 按年收费 4,980 元/年</p>
+        <p className="guide-meta">天津觅径科技有限公司 · 按年收费 {annualLabel}</p>
       </div>
 
       <section>
@@ -233,20 +233,20 @@ export default function Product() {
       <section>
         <div className="section-head">
           <h2>价格</h2>
-          <p>按年收费，一次说清，没有按次计费的隐性成本。</p>
+          <p>{annualTerms}</p>
         </div>
         <div className="price-card">
           <div className="price-left">
             <div className="price-amount">
-              ¥4,980<span>/ 年</span>
+              ¥{annualAmount}<span>/ 年</span>
             </div>
             <a className="pill" href="/pricing">查看价格与购买方式<span>→</span></a>
           </div>
           <ul className="price-list">
-            <li>合同审查、用工预检、企业知识管理三项能力</li>
-            <li>审查与修改分开，修订结果可导出 Word</li>
+            <li>合同审查与起草、用工预检、公司规则与履约提醒</li>
+            <li>对照客户回稿，按确认的内容修订并导出 Word</li>
             <li>原件与处理记录留存，支持复核与追溯</li>
-            <li>面向团队自助使用，不强制实施与定制交付</li>
+            <li>企业内部共享年度服务额度，具体权益以订单为准</li>
           </ul>
         </div>
 
